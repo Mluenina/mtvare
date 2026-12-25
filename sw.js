@@ -1,5 +1,5 @@
 /* mtvare: opens the app without internet. Shop data is never stored here. */
-const CACHE = 'mtvare-v1';
+const CACHE = 'mtvare-v2';
 const FILES = ['./', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
