@@ -876,6 +876,42 @@ main h1+.flourish,.info h1+.flourish{display:none}
   #items{padding-top:14px}
   .card-eco,.card-eco span{font-size:11px!important}.card-eco svg{width:11px;height:11px}.card .card-title{font-size:17px!important}
 }
+
+.slogan{font-family:var(--magic)!important;font-weight:400!important;letter-spacing:.02em!important;line-height:1.35!important}.auth-sl{display:none;margin:0 0 18px;font-size:23px;color:var(--accent)}@media (max-width:899px){.auth-sl{display:block}}.wl h1.slogan{font-size:27px!important;color:var(--accent)}
+
+/* first screen */
+.wl{max-width:420px;margin:0 auto;padding:44px 22px 60px;text-align:center}.wl-logo{color:var(--accent);margin:0 auto 26px}.wl-logo svg{width:min(270px,72vw);height:auto;display:block;margin:auto}.wl h1{font-size:26px;line-height:1.4;margin-bottom:4px}
+.wl-btns{display:grid;gap:14px;margin-top:26px}.wl-btns .btn{flex-direction:column;gap:2px;padding:14px 20px;height:auto}.wl-btns b{font-size:18px}.wl-btns small{font-weight:400;font-size:13px;opacity:.85}
+/* fee */
+.card-fee{font-size:12.5px;font-weight:600;margin:3px 0 0;color:var(--ink)}
+.fee-line{display:flex;align-items:center;gap:8px;margin:-6px 0 14px;font-size:14.5px;color:var(--muted)}
+.fee-rows{margin:12px 4px 0;display:grid;gap:8px;font-size:14.5px}.fee-rows>div{display:flex;justify-content:space-between;gap:16px;align-items:center}.fee-rows dt{color:var(--muted)}.fee-rows dd{margin:0;text-align:right;overflow-wrap:anywhere}.fee-rows+.co-total{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.mk-free{display:flex;gap:9px;align-items:center;margin:12px 0;padding:10px 13px;border-radius:12px;background:var(--eco-soft);font-size:14.5px;font-weight:600}.mk-free svg{width:22px;height:22px;flex:none;color:var(--eco)}
+.mk-sw{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin:-6px 0 14px;padding:0;border:0;background:none;color:var(--ink);font:inherit;font-size:14.5px;cursor:pointer;text-align:left}.mk-sw i{width:42px;height:24px;border-radius:99px;background:var(--line-strong);position:relative;flex:none;transition:background .2s}.mk-sw i::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}.mk-sw[aria-checked="true"] i{background:var(--accent)}.mk-sw[aria-checked="true"] i::after{transform:translateX(18px)}
+/* notifications: each one in its own bubble */
+#nt-list{background:none;border:0;padding:0;box-shadow:none}.notifs{gap:12px;margin-bottom:14px}.notifs li a{background:var(--plum-soft);border-radius:20px 20px 20px 6px;padding:13px 16px;border:1px solid transparent}.notifs li.unread a{background:var(--brand-soft);border-color:var(--brand)}.notifs svg{box-sizing:content-box;width:19px;height:19px;padding:7px;margin:0;border-radius:50%;background:var(--surface)}
+/* posting rules */
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.pr>div{border-radius:14px;padding:12px 14px}.pr-y{background:var(--eco-soft)}.pr-n{background:var(--brand-soft)}.pr ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px;font-size:14px;line-height:1.45}.pr li{padding-left:22px;position:relative}.pr li::before{position:absolute;left:0;font-weight:700}.pr-y li::before{content:"✓";color:var(--eco)}.pr-n li::before{content:"✕";color:var(--danger)}.pr-w{margin:16px 0 6px}.pr-s{margin:0;padding-left:22px;display:grid;gap:6px;font-size:14.5px}
+.pr-d{padding:0}.pr-d summary{padding:14px 18px;cursor:pointer;font-weight:600;min-height:48px}.pr-d>:not(summary){margin-left:18px;margin-right:18px}.pr-d>:last-child{padding-bottom:16px}.pr-d .pr{margin-top:2px}.pr-d .pr-s{padding-left:22px}
+.label-s{display:flex;gap:7px;align-items:flex-start;margin:10px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}.label-s svg{width:16px;height:16px;flex:none;margin-top:1px}
+@media (max-width:560px){.pr{grid-template-columns:1fr}}
+/* team tools */
+.mod{border-color:var(--accent);margin-top:14px}.mod h2{display:flex;align-items:center;gap:8px}.mod h2 svg{width:20px;height:20px}.mod .adm-b{display:flex;flex-wrap:wrap;margin-top:14px}.mod-l{margin:10px 0 0;padding-left:18px;font-size:14px;display:grid;gap:8px;overflow-wrap:anywhere}
+/* test payment */
+.dm-flag{display:flex;gap:10px;align-items:flex-start;background:var(--accent);color:var(--surface);border-radius:14px;padding:12px 15px;margin-bottom:20px;font-weight:600;font-size:14.5px;line-height:1.45}.dm-flag svg{width:20px;height:20px;flex:none}
+.dm-b{display:grid;gap:10px;margin-top:18px}.dm-bank{border:2px dashed var(--line-strong)}.dm-res{text-align:center}.dm-ic{display:grid;place-items:center;width:58px;height:58px;margin:4px auto 12px;border-radius:50%;font-size:28px;background:var(--eco-soft);color:var(--eco)}.dm-res.bad .dm-ic{background:var(--brand-soft);color:var(--danger)}
+/* smaller text on phones; fields stay at 16px, otherwise iPhones zoom in while typing */
+@media (max-width:820px){
+  body{font-size:15px}main h1,.narrow h1,.sell-wrap>h1,.auth-box h1,.toolbar h1,.wl h1,.profile-head h1,.seller-page .seller-head h1,.profile .profile-head h1{font-size:21px!important}
+  main h2,.panel h2,.toolbar h2{font-size:16.5px!important}.panel{padding:17px 16px}.sub,.notice,.terms-list{font-size:14px}.hint{font-size:12.5px}
+  .price-big{font-size:25px;margin:6px 0 12px}.co-total{font-size:16px}.co-total b,.sum-price{font-size:19px}.bal-card b{font-size:23px}
+  .gate{padding:18px 14px}.gate-body{padding:18px 18px 22px}.gate-body .flag{width:60px;height:40px;margin-bottom:12px}.gate-body h1{font-size:18px!important;margin-bottom:8px}.gate-q{font-size:16px;line-height:1.45;margin-bottom:8px}.gate-d{font-size:13px;line-height:1.55;margin-bottom:16px}
+  .hero h1{font-size:clamp(22px,6.6vw,27px)!important}.in,select,textarea{font-size:16px!important}
+}
+@media all{.panel.pr-d{padding:0}.fee-rows dd{flex:none;max-width:62%}.fee-rows .eco-q,.fee-line .eco-q{width:24px;height:24px;min-width:0;min-height:0;font-size:12px;position:relative;vertical-align:middle;margin:0 0 0 4px;flex:none;border-width:1px}.fee-rows .eco-q::after,.fee-line .eco-q::after{content:"";position:absolute;inset:-10px}
+.bell{position:relative}.bell .badge{top:1px;right:0;left:auto;min-width:17px;width:auto;height:17px;padding:0 4px;font-size:10.5px;line-height:17px;border-radius:99px}}
+/* language change */
+.vt-lang::view-transition-old(root),.vt-lang::view-transition-old(hdr),.vt-lang::view-transition-old(botnav){animation:vt-out .5s ease both}.vt-lang::view-transition-new(root),.vt-lang::view-transition-new(hdr),.vt-lang::view-transition-new(botnav){animation:vt-fade .7s ease both}
 </style>
 <a class="skip" id="skip" href="#main"></a>
 <div id="hdr"></div>
@@ -1055,17 +1091,17 @@ en: {
   err_code:"That code is wrong or has expired.", rs_back:"Back to log in",
   ph_face:"A face is visible. Crop it out or take the photo again without a face.",
   ph_facecheck:"This photo couldn't be checked. Check your internet and try again.",
-  label_tip_h:"Add a photo of the label", label_tip:"A clear photo of the tag with the brand, size and material helps buyers trust you.",
+  label_tip_h:"Add a photo of the label", label_tip:"Brand, size and material on the label help buyers trust you.",
   face_note:"Photos are checked for faces on your own phone. They aren't sent to an AI service.",
   err_pw:"Use at least 8 characters.",
   err_terms:"Accept the terms to continue.",
   err_exists:"An account with this email already exists. Log in instead.",
   err_cred:"Email or password is incorrect.",
-  auth_side_title:"Give things a second life",
-  auth_side_text:"Buy and sell second-hand and handmade things across Georgia.",
+  auth_side_title:"Under the moon, nothing goes to waste.",
+  auth_side_text:"Give things a second life and support small Georgian makers.",
   gate_title:"One last step",
   gate_q:"Do you agree that 20% of Georgia's territory is occupied by Russia?",
-  gate_detail:"Abkhazia and the Tskhinvali region (South Ossetia) are occupied. This community is built on respect for Georgia's territorial integrity.",
+  gate_detail:"Abkhazia and the Tskhinvali region (South Ossetia) are occupied. This website is founded on the recognition of Georgia's territorial integrity.",
   gate_yes:"Yes, I agree",
   gate_no:"No, I don't agree",
   gate_declined_title:"We can't create your account without this",
@@ -1380,18 +1416,33 @@ en: {
   report_send:"Prepare report",
   report_pick:"Please pick a reason.",
   report_note:"Next you'll copy the report and send it to us on Instagram.",
-  eco_line:"Saves about {co2} kg CO₂ and {water} l of water", imp_none:"no purchases yet", eco_mini:"−{co2} kg CO₂", duo_eco:"Used saves CO₂", duo_app:"Get the app", mk_one:"Entrepreneur", mk_w:"Woman entrepreneur", mk_all:"Entrepreneurs", mk_women:"Women entrepreneurs", mk_who:"Who is selling", mk_any:"Everyone",
+  eco_line:"Saves about {co2} kg CO₂ and {water} l of water", imp_none:"no purchases yet", eco_mini:"−{co2} kg CO₂", duo_eco:"Used saves CO₂", duo_app:"Get the app", wl_h:"Welcome to mtvare", wl_t:"What would you like to do?", wl_reg:"Register", wl_reg_t:"I'm new here", wl_log:"Log in", wl_log_t:"I already have an account",
+  fee_n:"Moon share", fee_card:"{p} with fee", fee_line:"+ Moon share ({n}) {f} = {p} in total", fee_row:"Moon share ({n})", fee_item:"Item price",
+  fee_i1:"The Moon share is mtvare's fee for buying and service. The buyer pays it on top of the price: 5% on second-hand items and 3% on entrepreneurs' own work, but at least 1.50 ₾. The seller gets their full price.", fee_i2h:"What does it pay for?", fee_a1:"Processing the online payment, because the bank charges for every payment.", fee_a2:"Keeping the website, the photos and the messages running.", fee_a3:"Checking listings and reports, so fake items are removed.", fee_a4:"Helping you when something goes wrong with an order.", fee_i3h:"Example", fee_ex:"A second-hand item costs 50 ₾. The Moon share is 2.50 ₾, so you pay 52.50 ₾. Delivery is separate.", fee_i4:"The Moon share is lower on entrepreneurs' work, to support small Georgian makers. Adding items is free for everyone.",
+  fee_sell:"You get your full price. The buyer pays 5% on top (the Moon share, at least 1.50 ₾) and pays for delivery.", fee_sell0:"You get your full price. The buyer pays 3% on top (the Moon share, at least 1.50 ₾) and pays for delivery.",
+  mk_free:"Adding your work is free and you get your full price. The buyer pays only 3% on top, instead of 5%, and at least 1.50 ₾.", mk_g5:"Adding items is free, and the buyer pays a 3% fee instead of 5%, at least 1.50 ₾.", mk_only_w:"Show items by women entrepreneurs",
+  pr_h:"What you can and can't post", pr_y:"You can", pr_n:"You can't", pr_y1:"Your own item that you have with you right now", pr_y2:"Clear photos you took yourself", pr_y3:"The true brand, size and condition, including any damage", pr_y4:"Clean items that are ready to send", pr_y5:"Entrepreneurs: only finished things you made yourself in Georgia",
+  pr_n1:"Photos from the internet, a shop or another person, and screenshots", pr_n2:"Photos where a face is visible", pr_n3:"Real leather, fur or animals", pr_n4:"Food, drinks, alcohol, tobacco, medicines, drugs or weapons", pr_n5:"Fake or stolen things", pr_n6:"Used underwear or opened cosmetics", pr_n7:"Other people's or imported products posted as your own work",
+  pr_wh:"What happens if you break the rules", pr_w1:"We hide the item and tell you why.", pr_w2:"You get a warning by email.", pr_w3:"If it happens again after a warning, your account can be blocked.", pr_w4:"For fraud or dangerous items we can block an account straight away.",
+  r26:"Every item has a fee called the Moon share. It is the price of buying and service: 5% on second-hand items, 3% on entrepreneurs' own work, and at least 1.50 ₾. The buyer pays it on top of the item's price and sees the total before ordering. Adding items is free.", r27:"If you break the posting rules, we hide the item and send you a warning by email. If it happens again, your account can be blocked. In serious cases, such as fraud, we can block it straight away.", d13:"If the team warns or blocks an account, we store the reason and the date, so that decisions stay fair.",
+  md_h:"mtvare team", md_warn:"Send warning", md_off:"Remove entrepreneur status", md_sus:"Block account", md_unsus:"Unblock", md_none:"No warnings yet.", md_n:"Warnings: {n}", md_next:"{name} already has a warning. The next step is blocking the account.", md_q_warn:"Warn {name}?", md_q_off:"Remove the entrepreneur status of {name}?", md_q_sus:"Block {name}?", md_t_warn:"They get your reason by email and as a notification. It also says that the account can be blocked after another violation.", md_t_off:"The status disappears. They get your reason by email with a warning that the account can be blocked after another violation. You can give the status back.", md_t_sus:"Their items disappear and they can't sell, buy or write. They get your reason by email. You can undo this.", md_why:"Reason", md_ph:"Choose a reason above or write your own", err_md:"Write a reason of at least 5 characters.", md_ok:"Done. The email is on its way.", md_k_warn:"Warning", md_k_maker_off:"Status removed", md_k_suspend:"Blocked",
+  ms_1:"Not own work", ms_2:"Not own item or photo", ms_3:"Not allowed", ms_4:"Rude or unsafe", mt_1:"Some of your items were not made by you. Entrepreneurs can only sell things they made themselves in Georgia.", mt_2:"An item or a photo you posted isn't yours. Please post only your own item, with photos you took yourself.", mt_3:"You posted something that can't be sold on mtvare. Please read the posting rules.", mt_4:"Your messages to other people broke our rules. Please be respectful.",
+  n_warn:"You got a warning from the mtvare team", n_suspend:"Your account was blocked. Questions: info@mtvare.store",
+  py_t:"Payment, delivery and returns", py_i:"How buying works on mtvare and when you get your money back.", py_1h:"Payment", py_1a:"You pay by card on the bank's secure page. mtvare never sees or stores your card number.", py_1b:"All prices are in Georgian lari (₾). You see the item price, the Moon share and the total before you pay.", py_1c:"Online payment is being connected now. Until it opens, no money is taken.", py_2h:"Delivery", py_2a:"We deliver only inside Georgia. The seller has {n} days to send the item.", py_2b:"The buyer pays for delivery. The seller pays nothing for it. The delivery price is shown separately before you pay.",
+  py_3h:"Cancelling and refunds", py_3a:"You can cancel any time before the seller sends the item. You get the full amount back, including the Moon share.", py_3b:"If the seller doesn't send the item in {n} days, the order is cancelled and you get the full amount back.", py_3c:"If the item doesn't arrive or isn't as described, press “Report a problem” on the order page and send us photos. If the problem is confirmed, you get the full amount back.", py_3d:"If you bought from an entrepreneur, the law lets you change your mind within 14 calendar days after you receive the item. You then send it back within 7 days. Some goods are exceptions, for example custom-made ones.", py_3e:"A private person's second-hand item can't be returned just because you changed your mind.", py_3f:"The refund goes to the same card you paid with, no later than 14 days after it is approved. Your bank may need a few more days to show it.", py_4h:"Who we are", py_name:"Name", py_id:"ID number", py_addr:"Address", py_phone:"Phone", py_mail:"Email", py_demo:"See a test payment", py_demo_t:"Try how paying will work, step by step. No money is taken.",
+  dm_t:"Test payment", dm_b:"This is a test. No money is taken, no order is made and no real card is needed.", dm_1:"Order", dm_2:"Payment", dm_3:"Result", dm_to:"Delivery", dm_to_v:"Test buyer, Tbilisi, test address 1", dm_del:"Delivery price", dm_del_v:"will be shown here", dm_m:"Payment method", dm_card:"Bank card", dm_ok:"I agree to the rules, and to the terms of payment and returns.", err_dm:"Please confirm this first.", dm_pay:"Pay {p}", dm_bank:"The bank's page", dm_bank_t:"After launch, the bank's own secure page opens here. The buyer types the card number there, not on mtvare.", dm_num:"Test card (can't be changed)", dm_yes:"Payment succeeds", dm_no:"Payment is refused", dm_x:"Buyer cancels", dm_paid:"Payment received", dm_paid_t:"The buyer sees this receipt and the seller gets a message to send the item.", dm_fail:"Payment didn't go through", dm_fail_t:"No money was taken. The buyer can try again.", dm_ref:"See a refund", dm_refd:"Money returned", dm_refd_t:"The full amount, including the Moon share, went back to the same card.", dm_no_n:"Test number", dm_date:"Date", dm_st:"Status", dm_again:"Start again", dm_retry:"Try again",
+ r28:"The buyer pays for delivery, not the seller. The price of delivery is shown before paying.", del_row:"Delivery", del_v:"paid by the buyer, separately", fee_min:"minimum", mk_one:"Entrepreneur", mk_w:"Woman entrepreneur", mk_all:"Entrepreneurs", mk_women:"Women entrepreneurs", mk_who:"Who is selling", mk_any:"Everyone",
   mk_be:"Become an entrepreneur", mk_text:"Do you make things yourself in Georgia? Sell your own work here.", mk_btn:"Become an entrepreneur", mk_info:"What does this mean?",
   mk_i_h:"What is an entrepreneur on mtvare?", mk_i1:"An entrepreneur is someone who makes things themselves in Georgia and sells their own work on mtvare, for example earrings, clothes, ceramics or paintings.",
   mk_i2h:"What you get", mk_g1:"Your work appears in a separate Entrepreneurs section and also in its usual category.", mk_g2:"An entrepreneur symbol next to your name and on your work.", mk_g3:"A brand name and your story on your page.", mk_g4:"You can sell several pieces with one listing.",
   mk_i3h:"The rules", mk_r1:"Sell only things you made yourself in Georgia. Reselling other people's or imported products is not allowed.", mk_r2:"List only finished items that you have right now, with the exact number of pieces. Made-to-order listings are not allowed.", mk_r3:"Food and drinks can't be listed by anyone. Real leather and fur are also not allowed.", mk_r4:"Registering your business, taxes and buyers' rights, such as returns, are your responsibility.", mk_r5:"If this isn't true, we'll remove your entrepreneur status.",
-  mk_name:"Brand name", mk_name_ph:"For example: Nino's Earrings", mk_about:"What do you make?", mk_about_ph:"For example: I make silver earrings by hand at home in Tbilisi.", mk_woman:"I'm a woman entrepreneur", mk_woman_i:"The filters have a separate section called Women entrepreneurs, so people can easily find and support businesses run by women. If you tick this, your work appears there too and your name says Woman entrepreneur. It's optional, we don't ask for documents, and you can change it any time.",
+  mk_name:"Brand name", mk_name_ph:"For example: Nino's Earrings", mk_about:"What do you make?", mk_about_ph:"For example: I make silver earrings by hand at home in Tbilisi.", mk_woman:"I'm a woman entrepreneur", mk_woman_i:"In the Entrepreneurs section people can choose to see items by women, so it is easy to find and support businesses run by women. If you tick this, your work appears there too and your name says Woman entrepreneur. It's optional, we don't ask for documents, and you can change it any time.",
   mk_agree:"I sell only finished items that I made myself in Georgia, and I follow the rules for entrepreneurs.", mk_save:"Save", mk_on:"You're an entrepreneur now. Add your work!", mk_saved:"Saved", mk_mine:"You're an entrepreneur", mk_edit:"Change brand details", mk_stop:"Stop being an entrepreneur", mk_stop_q:"Stop being an entrepreneur? Your items stay, but leave the Entrepreneurs section.", mk_stopped:"Entrepreneur status is off", mk_page:"See my page", mk_off:"Your entrepreneur status was removed because of the rules. If you think this is a mistake, write to us:",
   err_mk_name:"Write a brand name with 2 to 40 characters.", err_mk_about:"Write at least 10 characters about what you make.", err_mk_agree:"Please confirm this first.", err_mk_off:"Your entrepreneur status was removed.", err_mk:"Become an entrepreneur in your profile first.",
   mk_q:"What are you adding?", mk_new:"My own work", mk_new_t:"A new, finished item I made myself", mk_old:"A second-hand item", mk_old_t:"Something I used before", mk_stock:"How many pieces do you have?", mk_stock_h:"Only finished pieces that you have now. The number goes down with each order.", err_stock:"Write a number from 1 to 99.", mk_left:"{n} left", mk_hand:"Made in Georgia", mk_cond:"New, handmade", mk_note:"The maker sells this new item directly.",
   mk_rules:"I confirm that I made this item myself in Georgia, it is finished and ready to send, and it follows the rules.", mk_sec:"New things made by people in Georgia. When you buy here, you support a small business.", mk_none:"No entrepreneurs' work here yet", mk_none_t:"Do you make things yourself? Be the first!",
   it_edit:"Edit", it_edit_h:"Edit item", it_editing:"You are editing: {t}", it_edit_x:"Stop editing", it_save:"Save changes", it_saved:"Changes saved", it_hidden:"The mtvare team hid this item because of the rules. Nobody else can see it. Questions:", it_hid:"Hidden", it_feat:"mtvare's pick",
-  err_food:"Food and drinks can't be listed on mtvare.", food_notice:"Food and drinks can't be listed.", err_suspended:"Your account is suspended. Write to info@mtvare.store.", err_name_rule:"Use 3 to 20 letters and numbers, with at least one and at most four numbers, for example nina24.", name_hint:"Letters and at least one number, for example nina24. No emails or phone numbers.", name_mail:"Your username looks like an email address and everyone can see it. Please change it.",
+  err_food:"Food and drinks can't be listed on mtvare.", food_notice:"Food and drinks can't be listed.", err_suspended:"Your account is suspended. Write to info@mtvare.store.", err_name_rule:"Use 3 to 20 letters and numbers, with at least one and at most four numbers, for example maia24.", name_hint:"Letters and at least one number, for example maia24. No emails or phone numbers.", name_mail:"Your username looks like an email address and everyone can see it. Please change it.",
   rep_maker:"This isn't the seller's own work", rep_food:"Food or drink", n_report:"New report: {item}", n_hidden:"The mtvare team hid your item because of the rules: {item}", n_maker_off:"Your entrepreneur status was removed. Questions: info@mtvare.store",
   r21:"No food or drinks, from anyone, including entrepreneurs.", r22:"Entrepreneurs sell only new things they made themselves in Georgia. Reselling and imported products are not allowed.", r23:"Entrepreneurs list only finished items they have right now, with the exact number of pieces. No made-to-order listings.", r24:"Entrepreneurs follow the laws for their business themselves, including registration, taxes and buyers' rights. If someone lies, we remove the status.", r25:"A username has 3 to 20 letters and numbers with at least one number. It can't be an email, a phone number or offensive.",
   d12:"If you become an entrepreneur, your brand name, your description and, if you tick it, that you are a woman entrepreneur are public. The mtvare team can see reports, usernames, items and order status.",
@@ -1901,17 +1952,17 @@ ka: {
   err_code:"კოდი არასწორია ან ვადა გაუვიდა.", rs_back:"შესვლაზე დაბრუნება",
   ph_face:"ფოტოზე სახე ჩანს. ამოჭერი ან თავიდან გადაიღე სახის გარეშე.",
   ph_facecheck:"ფოტოს შემოწმება ვერ მოხერხდა. შეამოწმე ინტერნეტი და თავიდან სცადე.",
-  label_tip_h:"დაამატე იარლიყის ფოტო", label_tip:"სასურველია, იარლიყი მკაფიოდ ჩანდეს: ბრენდი, ზომა და მასალა. ასე მყიდველი მეტად გენდობა.",
+  label_tip_h:"დაამატე იარლიყის ფოტო", label_tip:"ბრენდი, ზომა და მასალა მყიდველს ნდობას უმატებს.",
   face_note:"სახეს შენივე ტელეფონი ამოწმებს. ფოტო ხელოვნური ინტელექტის სერვისს არ ეგზავნება.",
   err_pw:"გამოიყენე მინიმუმ 8 სიმბოლო.",
   err_terms:"გასაგრძელებლად დაეთანხმე წესებს.",
   err_exists:"ამ ელფოსტით ანგარიში უკვე არსებობს. სცადე შესვლა.",
   err_cred:"ელფოსტა ან პაროლი არასწორია.",
-  auth_side_title:"მიეცი ნივთებს მეორე სიცოცხლე",
-  auth_side_text:"იყიდე და გაყიდე მეორადი და ხელნაკეთი ნივთები მთელ საქართველოში.",
+  auth_side_title:"მთვარის შუქზე არაფერი იკარგება.",
+  auth_side_text:"აჩუქე ნივთებს მეორე სიცოცხლე და მხარი დაუჭირე ქართველ მეწარმეებს.",
   gate_title:"ბოლო ნაბიჯი",
   gate_q:"ეთანხმები თუ არა, რომ საქართველოს ტერიტორიის 20% რუსეთის მიერ არის ოკუპირებული?",
-  gate_detail:"ოკუპირებულია აფხაზეთი და ცხინვალის რეგიონი (სამხრეთ ოსეთი). ეს საზოგადოება საქართველოს ტერიტორიული მთლიანობის პატივისცემას ეფუძნება.",
+  gate_detail:"ოკუპირებულია აფხაზეთი და ცხინვალის რეგიონი (სამხრეთ ოსეთი). ეს ვებგვერდი საქართველოს ტერიტორიული მთლიანობის აღიარებას ეფუძნება.",
   gate_yes:"დიახ, ვეთანხმები",
   gate_no:"არა, არ ვეთანხმები",
   gate_declined_title:"ამის გარეშე ანგარიშს ვერ შევქმნით",
@@ -2226,18 +2277,33 @@ ka: {
   report_send:"საჩივრის მომზადება",
   report_pick:"გთხოვ, აირჩიე მიზეზი.",
   report_note:"შემდეგ ტექსტს დააკოპირებ და ინსტაგრამზე გამოგვიგზავნი.",
-  eco_line:"ზოგავს დაახლოებით {co2} კგ CO₂-სა და {water} ლ წყალს", imp_none:"ჯერ არაფერი გიყიდია", eco_mini:"−{co2} კგ CO₂", duo_eco:"მეორადი ზოგავს CO₂-ს", duo_app:"დააყენე აპი", mk_one:"მეწარმე", mk_w:"ქალი მეწარმე", mk_all:"მეწარმეები", mk_women:"ქალი მეწარმეები", mk_who:"ვინ ყიდის", mk_any:"ყველა",
+  eco_line:"ზოგავს დაახლოებით {co2} კგ CO₂-სა და {water} ლ წყალს", imp_none:"ჯერ არაფერი გიყიდია", eco_mini:"−{co2} კგ CO₂", duo_eco:"მეორადი ზოგავს CO₂-ს", duo_app:"დააყენე აპი", wl_h:"კეთილი იყოს შენი მობრძანება", wl_t:"რისი გაკეთება გინდა?", wl_reg:"რეგისტრაცია", wl_reg_t:"აქ პირველად ვარ", wl_log:"შესვლა", wl_log_t:"ანგარიში უკვე მაქვს",
+  fee_n:"მთვარის წილი", fee_card:"საკომისიოთი {p}", fee_line:"+ მთვარის წილი ({n}) {f} = სულ {p}", fee_row:"მთვარის წილი ({n})", fee_item:"ნივთის ფასი",
+  fee_i1:"მთვარის წილი არის mtvare-ს საკომისიო, ანუ ყიდვისა და მომსახურების ფასი. ის მყიდველს ფასზე ემატება: მეორად ნივთზე 5%, მეწარმის ნამუშევარზე 3%, მინიმუმ 1,50 ₾. გამყიდველი თავის ფასს სრულად იღებს.", fee_i2h:"რაში იხარჯება?", fee_a1:"ონლაინ გადახდის მომსახურებაში, რადგან ბანკი ყოველ გადახდაზე თანხას იღებს.", fee_a2:"საიტის, ფოტოებისა და შეტყობინებების გამართულ მუშაობაში.", fee_a3:"განცხადებებისა და საჩივრების შემოწმებაში, რომ ყალბი ნივთები წავშალოთ.", fee_a4:"შენს დახმარებაში, თუ შეკვეთას პრობლემა შეექმნა.", fee_i3h:"მაგალითი", fee_ex:"მეორადი ნივთი 50 ₾ ღირს. მთვარის წილი 2,50 ₾-ია, ამიტომ სულ 52,50 ₾-ს იხდი. მიტანა ცალკეა.", fee_i4:"მეწარმეების ნამუშევრებზე მთვარის წილი უფრო მცირეა, რომ პატარა ქართულ ბიზნესს მხარი დავუჭიროთ. ნივთის ატვირთვა ყველასთვის უფასოა.",
+  fee_sell:"შენს ფასს სრულად მიიღებ. მყიდველს ზემოდან 5% ემატება (მთვარის წილი, მინიმუმ 1,50 ₾) და მიტანასაც ის იხდის.", fee_sell0:"შენს ფასს სრულად მიიღებ. მყიდველს ზემოდან 3% ემატება (მთვარის წილი, მინიმუმ 1,50 ₾) და მიტანასაც ის იხდის.",
+  mk_free:"ატვირთვა უფასოა და შენს ფასს სრულად მიიღებ. მყიდველს 5%-ის ნაცვლად მხოლოდ 3% ემატება, მინიმუმ 1,50 ₾.", mk_g5:"ნივთის ატვირთვა უფასოა და მყიდველს 5%-ის ნაცვლად 3% საკომისიო ემატება, მინიმუმ 1,50 ₾.", mk_only_w:"მაჩვენე ქალი მეწარმეების ნივთები",
+  pr_h:"რისი დადება შეიძლება და რისი არა", pr_y:"შეიძლება", pr_n:"არ შეიძლება", pr_y1:"შენი საკუთარი ნივთი, რომელიც ახლა გაქვს", pr_y2:"შენი გადაღებული, ნათელი ფოტოები", pr_y3:"სწორი ბრენდი, ზომა და მდგომარეობა. თუ დაზიანებულია, ესეც დაწერე", pr_y4:"სუფთა და გასაგზავნად მზა ნივთი", pr_y5:"მეწარმეებისთვის: მხოლოდ მზა ნივთი, რომელიც თვითონ დაამზადე საქართველოში",
+  pr_n1:"ინტერნეტიდან, მაღაზიიდან ან სხვისგან აღებული ფოტო და სქრინშოტი", pr_n2:"ფოტო, რომელზეც სახე ჩანს", pr_n3:"ნამდვილი ტყავი, ბეწვი ან ცხოველი", pr_n4:"საჭმელი, სასმელი, ალკოჰოლი, თამბაქო, წამალი, ნარკოტიკი ან იარაღი", pr_n5:"ყალბი ან მოპარული ნივთი", pr_n6:"გამოყენებული საცვალი ან გახსნილი კოსმეტიკა", pr_n7:"სხვისი ან უცხოეთიდან შემოტანილი პროდუქცია შენი ნამუშევრის სახელით",
+  pr_wh:"რა ხდება, თუ წესს დაარღვევ", pr_w1:"ნივთს ვმალავთ და მიზეზს გწერთ.", pr_w2:"ელფოსტაზე გაფრთხილება მოგივა.", pr_w3:"თუ გაფრთხილების შემდეგ ისევ განმეორდა, ანგარიში შეიძლება დაიბლოკოს.", pr_w4:"თაღლითობის ან სახიფათო ნივთის შემთხვევაში ანგარიში შეიძლება მაშინვე დავბლოკოთ.",
+  r26:"ყველა ნივთს აქვს საკომისიო, რომელსაც „მთვარის წილი“ ჰქვია. ეს არის ყიდვისა და მომსახურების ფასი: მეორად ნივთზე 5%, მეწარმის საკუთარ ნამუშევარზე 3%, მინიმუმ 1,50 ₾. ის ნივთის ფასზე მყიდველს ემატება და ჯამს შეკვეთამდე ხედავს. ნივთის ატვირთვა უფასოა.", r27:"თუ ნივთის დადების წესს დაარღვევ, ნივთს ვმალავთ და ელფოსტაზე გაფრთხილებას გიგზავნით. თუ განმეორდა, ანგარიში შეიძლება დაიბლოკოს. მძიმე შემთხვევაში, მაგალითად თაღლითობისას, შეიძლება მაშინვე დავბლოკოთ.", d13:"თუ გუნდი ანგარიშს აფრთხილებს ან ბლოკავს, ვინახავთ მიზეზსა და თარიღს, რომ გადაწყვეტილებები სამართლიანი იყოს.",
+  md_h:"mtvare-ს გუნდი", md_warn:"გაფრთხილება", md_off:"მეწარმის სტატუსის გაუქმება", md_sus:"ანგარიშის დაბლოკვა", md_unsus:"ბლოკის მოხსნა", md_none:"გაფრთხილება ჯერ არ აქვს.", md_n:"გაფრთხილებები: {n}", md_next:"{name}-ს გაფრთხილება უკვე აქვს. შემდეგი ნაბიჯი ანგარიშის დაბლოკვაა.", md_q_warn:"გავაფრთხილოთ {name}?", md_q_off:"გავუუქმოთ {name}-ს მეწარმის სტატუსი?", md_q_sus:"დავბლოკოთ {name}?", md_t_warn:"შენი მიზეზი ელფოსტაზე და შეტყობინებებში მიუვა. იქვე წერია, რომ კიდევ ერთი დარღვევის შემდეგ ანგარიში შეიძლება დაიბლოკოს.", md_t_off:"სტატუსი გაქრება. შენი მიზეზი ელფოსტაზე მიუვა და იქვე წერია, რომ კიდევ ერთი დარღვევის შემდეგ ანგარიში შეიძლება დაიბლოკოს. სტატუსის დაბრუნება შეგიძლია.", md_t_sus:"მისი ნივთები გაქრება და ვერც იყიდის, ვერც გაყიდის და ვერც მისწერს ვინმეს. მიზეზი ელფოსტაზე მიუვა. ბლოკის მოხსნა შეგიძლია.", md_why:"მიზეზი", md_ph:"აირჩიე მიზეზი ზემოთ ან დაწერე შენი სიტყვებით", err_md:"დაწერე მიზეზი, მინიმუმ 5 სიმბოლო.", md_ok:"შესრულდა. წერილი იგზავნება.", md_k_warn:"გაფრთხილება", md_k_maker_off:"სტატუსი გაუქმდა", md_k_suspend:"დაიბლოკა",
+  ms_1:"მისი ნამუშევარი არ არის", ms_2:"ნივთი ან ფოტო სხვისია", ms_3:"აკრძალული ნივთი", ms_4:"უხეში საქციელი", mt_1:"თქვენს გვერდზე არის ნივთი, რომელიც თქვენი დამზადებული არ არის. მეწარმეს მხოლოდ საკუთარი, საქართველოში დამზადებული ნივთის გაყიდვა შეუძლია.", mt_2:"თქვენ მიერ დადებული ნივთი ან ფოტო თქვენი არ არის. გთხოვთ, დადოთ მხოლოდ საკუთარი ნივთი, თქვენი გადაღებული ფოტოთი.", mt_3:"თქვენ დადეთ ნივთი, რომლის გაყიდვა mtvare-ზე არ შეიძლება. გთხოვთ, წაიკითხოთ ნივთის დადების წესები.", mt_4:"თქვენმა მიმოწერამ სხვებთან წესები დაარღვია. გთხოვთ, პატივი სცეთ სხვა მომხმარებლებს.",
+  n_warn:"mtvare-ს გუნდმა გაფრთხილება გამოგიგზავნა", n_suspend:"შენი ანგარიში დაიბლოკა. კითხვებისთვის: info@mtvare.store",
+  py_t:"გადახდა, მიტანა და დაბრუნება", py_i:"როგორ ხდება ყიდვა mtvare-ზე და როდის გიბრუნდება თანხა.", py_1h:"გადახდა", py_1a:"იხდი ბარათით, ბანკის დაცულ გვერდზე. ბარათის ნომერს mtvare ვერ ხედავს და არ ინახავს.", py_1b:"ყველა ფასი ლარშია (₾). გადახდამდე ხედავ ნივთის ფასს, მთვარის წილსა და ჯამს.", py_1c:"ონლაინ გადახდა ახლა ერთვება. მის გახსნამდე თანხა არ ჩამოგეჭრება.", py_2h:"მიტანა", py_2a:"ვიტანთ მხოლოდ საქართველოს ფარგლებში. გამყიდველს ნივთის გასაგზავნად {n} დღე აქვს.", py_2b:"მიტანას მყიდველი იხდის, გამყიდველი კი არაფერს. მიტანის ფასი ცალკე გამოჩნდება, გადახდამდე.",
+  py_3h:"გაუქმება და თანხის დაბრუნება", py_3a:"შეკვეთის გაუქმება შეგიძლია, სანამ გამყიდველი ნივთს გააგზავნის. თანხა სრულად გიბრუნდება, მთვარის წილის ჩათვლით.", py_3b:"თუ გამყიდველმა ნივთი {n} დღეში არ გააგზავნა, შეკვეთა უქმდება და თანხა სრულად გიბრუნდება.", py_3c:"თუ ნივთი არ მოვიდა ან აღწერას არ შეესაბამება, შეკვეთის გვერდზე დააჭირე „პრობლემის შეტყობინება“-ს და გამოგვიგზავნე ფოტოები. თუ პრობლემა დადასტურდა, თანხა სრულად გიბრუნდება.", py_3d:"თუ მეწარმისგან იყიდე, კანონით უფლება გაქვს, ნივთის მიღებიდან 14 კალენდარული დღის განმავლობაში გადაიფიქრო. ამის შემდეგ ნივთი 7 დღეში უნდა დააბრუნო. არის გამონაკლისები, მაგალითად შეკვეთით დამზადებული ნივთი.", py_3e:"კერძო პირისგან ნაყიდი მეორადი ნივთი მხოლოდ იმიტომ არ ბრუნდება, რომ გადაიფიქრე.", py_3f:"თანხა იმავე ბარათზე ბრუნდება, რომლითაც გადაიხადე, დადასტურებიდან არაუგვიანეს 14 დღისა. შენს ბანკს მის ასახვას შეიძლება კიდევ რამდენიმე დღე დასჭირდეს.", py_4h:"ვინ ვართ", py_name:"სახელი", py_id:"საიდენტიფიკაციო ნომერი", py_addr:"მისამართი", py_phone:"ტელეფონი", py_mail:"ელფოსტა", py_demo:"სატესტო გადახდის ნახვა", py_demo_t:"ნახე ნაბიჯ-ნაბიჯ, როგორ მოხდება გადახდა. თანხა არ ჩამოიჭრება.",
+  dm_t:"სატესტო გადახდა", dm_b:"ეს ტესტია. თანხა არ ჩამოიჭრება, შეკვეთა არ იქმნება და ნამდვილი ბარათი არ გჭირდება.", dm_1:"შეკვეთა", dm_2:"გადახდა", dm_3:"შედეგი", dm_to:"მიტანა", dm_to_v:"სატესტო მყიდველი, თბილისი, სატესტო მისამართი 1", dm_del:"მიტანის ფასი", dm_del_v:"აქ გამოჩნდება", dm_m:"გადახდის საშუალება", dm_card:"საბანკო ბარათი", dm_ok:"ვეთანხმები წესებს და გადახდისა და დაბრუნების პირობებს.", err_dm:"ჯერ ეს დაადასტურე.", dm_pay:"გადახდა {p}", dm_bank:"ბანკის გვერდი", dm_bank_t:"გაშვების შემდეგ აქ ბანკის საკუთარი დაცული გვერდი გაიხსნება. მყიდველი ბარათის ნომერს იქ წერს და არა mtvare-ზე.", dm_num:"სატესტო ბარათი (არ იცვლება)", dm_yes:"გადახდა წარმატებულია", dm_no:"ბანკმა უარი თქვა", dm_x:"მყიდველმა გააუქმა", dm_paid:"გადახდა მიღებულია", dm_paid_t:"მყიდველი ამ ქვითარს ხედავს, გამყიდველს კი შეტყობინება მიუვა, რომ ნივთი გააგზავნოს.", dm_fail:"გადახდა ვერ შესრულდა", dm_fail_t:"თანხა არ ჩამოჭრილა. მყიდველს შეუძლია თავიდან სცადოს.", dm_ref:"თანხის დაბრუნების ნახვა", dm_refd:"თანხა დაბრუნებულია", dm_refd_t:"თანხა სრულად, მთვარის წილის ჩათვლით, იმავე ბარათზე დაბრუნდა.", dm_no_n:"სატესტო ნომერი", dm_date:"თარიღი", dm_st:"სტატუსი", dm_again:"თავიდან დაწყება", dm_retry:"თავიდან ცდა",
+ r28:"მიტანას მყიდველი იხდის და არა გამყიდველი. მიტანის ფასი გადახდამდე გამოჩნდება.", del_row:"მიტანა", del_v:"იხდის მყიდველი, ცალკე", fee_min:"მინიმალური", mk_one:"მეწარმე", mk_w:"ქალი მეწარმე", mk_all:"მეწარმეები", mk_women:"ქალი მეწარმეები", mk_who:"ვინ ყიდის", mk_any:"ყველა",
   mk_be:"გახდი მეწარმე", mk_text:"ნივთებს თვითონ ამზადებ საქართველოში? გაყიდე შენი ნამუშევარი აქ.", mk_btn:"გახდი მეწარმე", mk_info:"რას ნიშნავს ეს?",
   mk_i_h:"რას ნიშნავს „მეწარმე“?", mk_i1:"მეწარმე არის ადამიანი, რომელიც ნივთებს თვითონ ამზადებს საქართველოში და mtvare-ზე საკუთარ ნამუშევარს ყიდის. მაგალითად, საყურეებს, ტანსაცმელს, კერამიკას ან ნახატებს.",
   mk_i2h:"რას მიიღებ", mk_g1:"შენი ნამუშევრები გამოჩნდება ცალკე განყოფილებაში „მეწარმეები“ და თავის ჩვეულებრივ კატეგორიაშიც.", mk_g2:"შენს სახელთან და ნამუშევრებზე მეწარმის სიმბოლო იქნება.", mk_g3:"შენს გვერდზე დაიწერება ბრენდის სახელი და შენი ისტორია.", mk_g4:"ერთი განცხადებით რამდენიმე ცალის გაყიდვა შეგეძლება.",
   mk_i3h:"წესები", mk_r1:"გაყიდე მხოლოდ ის, რაც თვითონ დაამზადე საქართველოში. სხვისი ან უცხოეთიდან შემოტანილი პროდუქციის გადაყიდვა არ შეიძლება.", mk_r2:"დაამატე მხოლოდ მზა ნივთი, რომელიც ახლა გაქვს, და ზუსტი რაოდენობა მიუთითე. შეკვეთით დასამზადებელ ნივთს ნუ დადებ.", mk_r3:"საჭმლისა და სასმლის ატვირთვა არავის შეუძლია. აკრძალულია ნამდვილი ტყავი და ბეწვიც.", mk_r4:"ბიზნესის რეგისტრაცია, გადასახადები და მყიდველის უფლებები, მაგალითად დაბრუნება, შენი პასუხისმგებლობაა.", mk_r5:"თუ სიმართლეს არ წერ, მეწარმის სტატუსს გაგიუქმებთ.",
-  mk_name:"ბრენდის სახელი", mk_name_ph:"მაგალითად: ნინოს საყურეები", mk_about:"რას ამზადებ?", mk_about_ph:"მაგალითად: ვერცხლის საყურეებს ხელით ვამზადებ თბილისში, სახლში.", mk_woman:"ქალი მეწარმე ვარ", mk_woman_i:"ფილტრებში ცალკე განყოფილებაა „ქალი მეწარმეები“, რომ ხალხმა ქალების ბიზნესები ადვილად იპოვოს და მხარი დაუჭიროს. თუ მონიშნავ, შენი ნამუშევრები იქაც გამოჩნდება და სახელთან „ქალი მეწარმე“ დაგეწერება. მონიშვნა სავალდებულო არ არის, საბუთს არ გთხოვთ და შეცვლა ნებისმიერ დროს შეგიძლია.",
+  mk_name:"ბრენდის სახელი", mk_name_ph:"მაგალითად: ნინოს საყურეები", mk_about:"რას ამზადებ?", mk_about_ph:"მაგალითად: ვერცხლის საყურეებს ხელით ვამზადებ თბილისში, სახლში.", mk_woman:"ქალი მეწარმე ვარ", mk_woman_i:"„მეწარმეების“ განყოფილებაში ადამიანს შეუძლია ქალების ნამუშევრები გამოაჩინოს, რომ ქალების ბიზნესები ადვილად იპოვოს და მხარი დაუჭიროს. თუ მონიშნავ, შენი ნამუშევრებიც იქ გამოჩნდება და სახელთან დაეწერება „ქალი მეწარმე“. ეს ნებაყოფლობითია, საბუთს არ ვითხოვთ და ნებისმიერ დროს შეცვლი.",
   mk_agree:"ვყიდი მხოლოდ მზა ნივთებს, რომლებიც თვითონ დავამზადე საქართველოში, და ვიცავ მეწარმეების წესებს.", mk_save:"შენახვა", mk_on:"უკვე მეწარმე ხარ. დაამატე შენი ნამუშევარი!", mk_saved:"შენახულია", mk_mine:"შენ მეწარმე ხარ", mk_edit:"ბრენდის ინფორმაციის შეცვლა", mk_stop:"აღარ ვარ მეწარმე", mk_stop_q:"გამოვრთოთ მეწარმის სტატუსი? ნივთები დარჩება, მაგრამ მეწარმეების განყოფილებიდან გაქრება.", mk_stopped:"მეწარმის სტატუსი გამორთულია", mk_page:"ჩემი გვერდის ნახვა", mk_off:"მეწარმის სტატუსი წესების გამო გაგიუქმდა. თუ ფიქრობ, რომ შეცდომაა, მოგვწერე:",
   err_mk_name:"დაწერე ბრენდის სახელი, 2-დან 40 სიმბოლომდე.", err_mk_about:"დაწერე მინიმუმ 10 სიმბოლო იმაზე, რას ამზადებ.", err_mk_agree:"ჯერ ეს დაადასტურე.", err_mk_off:"მეწარმის სტატუსი გაგიუქმდა.", err_mk:"ჯერ პროფილში გახდი მეწარმე.",
   mk_q:"რას ამატებ?", mk_new:"ჩემი ნამუშევარი", mk_new_t:"ახალი, მზა ნივთი, რომელიც თვითონ დავამზადე", mk_old:"მეორადი ნივთი", mk_old_t:"ნივთი, რომელიც უკვე გამოვიყენე", mk_stock:"რამდენი ცალი გაქვს?", mk_stock_h:"მხოლოდ მზა ცალები, რომლებიც ახლა გაქვს. რიცხვი ყოველ შეკვეთაზე შემცირდება.", err_stock:"დაწერე რიცხვი 1-დან 99-მდე.", mk_left:"დარჩა {n}", mk_hand:"დამზადებულია საქართველოში", mk_cond:"ახალი, ხელნაკეთი", mk_note:"ამ ახალ ნივთს პირდაპირ მისი ავტორი ყიდის.",
   mk_rules:"ვადასტურებ, რომ ეს ნივთი თვითონ დავამზადე საქართველოში, მზადაა გასაგზავნად და შეესაბამება წესებს.", mk_sec:"საქართველოში დამზადებული ახალი ნივთები. აქ ყიდვით პატარა ბიზნესს ეხმარები.", mk_none:"მეწარმეების ნამუშევრები აქ ჯერ არ არის", mk_none_t:"შენც ამზადებ რამეს? იყავი პირველი!",
   it_edit:"რედაქტირება", it_edit_h:"ნივთის რედაქტირება", it_editing:"არედაქტირებ: {t}", it_edit_x:"რედაქტირების შეწყვეტა", it_save:"ცვლილებების შენახვა", it_saved:"ცვლილებები შენახულია", it_hidden:"mtvare-ს გუნდმა ეს ნივთი წესების გამო დამალა. მას სხვა ვერავინ ხედავს. კითხვებისთვის:", it_hid:"დამალულია", it_feat:"mtvare-ს რჩეული",
-  err_food:"mtvare-ზე საჭმლისა და სასმლის ატვირთვა არ შეიძლება.", food_notice:"საჭმლისა და სასმლის ატვირთვა აკრძალულია.", err_suspended:"შენი ანგარიში შეჩერებულია. მოგვწერე: info@mtvare.store.", err_name_rule:"გამოიყენე 3-დან 20-მდე ასო და რიცხვი. ციფრი უნდა იყოს მინიმუმ ერთი და მაქსიმუმ ოთხი, მაგალითად nina24.", name_hint:"ასოები და მინიმუმ ერთი რიცხვი, მაგალითად nina24. ელფოსტა და ტელეფონის ნომერი არ ჩაწერო.", name_mail:"შენი სახელი ელფოსტას ჰგავს და მას ყველა ხედავს. გთხოვ, შეცვალე.",
+  err_food:"mtvare-ზე საჭმლისა და სასმლის ატვირთვა არ შეიძლება.", food_notice:"საჭმლისა და სასმლის ატვირთვა აკრძალულია.", err_suspended:"შენი ანგარიში შეჩერებულია. მოგვწერე: info@mtvare.store.", err_name_rule:"გამოიყენე 3-დან 20-მდე ასო და რიცხვი. ციფრი უნდა იყოს მინიმუმ ერთი და მაქსიმუმ ოთხი, მაგალითად maia24.", name_hint:"ასოები და მინიმუმ ერთი რიცხვი, მაგალითად maia24. ელფოსტა და ტელეფონის ნომერი არ ჩაწერო.", name_mail:"შენი სახელი ელფოსტას ჰგავს და მას ყველა ხედავს. გთხოვ, შეცვალე.",
   rep_maker:"ეს გამყიდველის ნამუშევარი არ არის", rep_food:"საჭმელი ან სასმელი", n_report:"ახალი საჩივარი: {item}", n_hidden:"mtvare-ს გუნდმა წესების გამო დამალა შენი ნივთი: {item}", n_maker_off:"მეწარმის სტატუსი გაგიუქმდა. კითხვებისთვის: info@mtvare.store",
   r21:"საჭმლისა და სასმლის ატვირთვა არავის შეუძლია, მათ შორის მეწარმეებსაც.", r22:"მეწარმეები ყიდიან მხოლოდ ახალ ნივთებს, რომლებიც თვითონ დაამზადეს საქართველოში. გადაყიდვა და უცხოეთიდან შემოტანილი პროდუქცია აკრძალულია.", r23:"მეწარმეები ამატებენ მხოლოდ მზა ნივთს, რომელიც ახლა აქვთ, და უთითებენ ზუსტ რაოდენობას. შეკვეთით დასამზადებელი ნივთები არ მიიღება.", r24:"მეწარმეები თვითონ იცავენ ბიზნესის კანონებს: რეგისტრაციას, გადასახადებსა და მყიდველის უფლებებს. თუ ვინმე იტყუება, სტატუსს ვაუქმებთ.", r25:"მომხმარებლის სახელში უნდა იყოს 3-დან 20-მდე ასო და რიცხვი, მინიმუმ ერთი ციფრით. არ შეიძლება ელფოსტა, ტელეფონის ნომერი ან შეურაცხმყოფელი სიტყვა.",
   d12:"თუ მეწარმე გახდები, საჯაროა შენი ბრენდის სახელი, აღწერა და, თუ მონიშნე, ისიც, რომ ქალი მეწარმე ხარ. mtvare-ს გუნდი ხედავს საჩივრებს, მომხმარებლის სახელებს, ნივთებსა და შეკვეთის სტატუსს.",
@@ -2810,7 +2876,7 @@ const ext = {ready:false, alerts:true, v2:false, admin:false, makerOff:false};
 let siteNote = null;
 let PROF = {}, follows = [], blocks = [];
 const myCity = () => { const p = session && PROF[session.id]; return (p&&p.city) || (session&&session.city) || 'tbilisi'; };
-const ui = {reportOpen:null,hideItem:null,rate:0,q:'',dept:'all',type:'all',conds:[],min:'',max:'',colors:[],city:'all',sort:'new',pi:0,next:null,declined:false,step:1,filtersOpen:false,brand:'',size:'all',mat:'all',posted:'all',extra:'all',mk:'all',ntab:null,adm:null,info:null,mkOpen:false,impOpen:false,pending:null,offerOpen:false,offerItem:null,priceItem:null,sampleNote:false,confirmCancel:null,ecoOpen:false,sup:{open:false,msgs:[{from:'them',key:'support_hi',chips:[0,3,5,1,9]}],busy:false}};
+const ui = {mod:{},modUser:null,demo:null,reportOpen:null,hideItem:null,rate:0,q:'',dept:'all',type:'all',conds:[],min:'',max:'',colors:[],city:'all',sort:'new',pi:0,next:null,declined:false,step:1,filtersOpen:false,brand:'',size:'all',mat:'all',posted:'all',extra:'all',mk:'all',ntab:null,adm:null,info:null,mkOpen:false,impOpen:false,pending:null,offerOpen:false,offerItem:null,priceItem:null,sampleNote:false,confirmCancel:null,ecoOpen:false,sup:{open:false,msgs:[{from:'them',key:'support_hi',chips:[0,3,5,1,9]}],busy:false}};
 let draft = newDraft();
 let lastRK = '';
 function newDraft(){return {photos:[],sigs:[],own:false,title:'',desc:'',dept:'',type:'',brand:'',cond:'',size:'',extra:'',weight:'',meas:{},colors:[],materials:[],matOther:'',price:'',city:myCity(),rules:false,made:false,stock:'1',editId:''}}
@@ -3024,7 +3090,7 @@ function cleanOrder(r){
   const colors = arr(s.colors).filter(c=>has(COLOR_HEX,c));
   return {id:r.id, buyer:r.buyer_id, sellerId:r.seller_id, buyerName: NAMES[r.buyer_id] || str(r.buyer_name,30), itemId:id,
     item:{id, title:str(s.title,80), dept, type, made:!!s.made, colors: colors.length?colors:['multi'], seller: NAMES[r.seller_id] || str(s.seller,30), city:cityOr(s.city), photos: arr(s.photos).filter(safePhoto).slice(0,1)},
-    price:Number(r.price)||0, ts:Date.parse(r.created_at), shipBy:Date.parse(r.ship_by), status: ORDER_STATUS.includes(r.status) ? r.status : 'cancelled', reason:str(r.reason,10),
+    price:Number(r.price)||0, fee:Math.max(0,Number(s.fee)||0), ts:Date.parse(r.created_at), shipBy:Date.parse(r.ship_by), status: ORDER_STATUS.includes(r.status) ? r.status : 'cancelled', reason:str(r.reason,10),
     ship:{name:str(r.ship_name,60), city:cityOr(r.ship_city), address:str(r.ship_address,100)}};
 }
 function buildThreads(ts, ms){
@@ -3034,7 +3100,7 @@ function buildThreads(ts, ms){
   return out;
 }
 const ORDER_KEYS = ['n_sold','n_shipped','n_accepted','n_return','n_cancelled'];
-const NKEYS = ['n_report','n_hidden','n_maker_off','n_fav','n_msg','n_offer','n_offer_yes','n_offer_no','n_sold','n_shipped','n_accepted','n_return','n_cancelled','n_drop'];
+const NKEYS = ['n_warn','n_suspend','n_report','n_hidden','n_maker_off','n_fav','n_msg','n_offer','n_offer_yes','n_offer_no','n_sold','n_shipped','n_accepted','n_return','n_cancelled','n_drop'];
 function cleanNotif(r){
   if(!NKEYS.includes(r.k)) return null;
   const d = r.data||{}, id = UUID.test(d.id) ? d.id : '';
@@ -3042,6 +3108,8 @@ function cleanNotif(r){
   if(ORDER_KEYS.includes(r.k)){ if(UUID.test(d.order)) href='#/order/'+d.order; }
   else if(r.k==='n_report') href = '#/admin';
   else if(r.k==='n_maker_off') href = '#/profile';
+  else if(r.k==='n_warn') href = '#/terms';
+  else if(r.k==='n_suspend') href = '#/notifications';
   else if(r.k==='n_drop' || r.k==='n_fav' || r.k==='n_hidden'){ if(id) href='#/item/'+id; }
   else if(id) href = '#/chat/'+id + (session && d.buyer!==session.id && UUID.test(d.buyer) ? '/'+d.buyer : '');
   return {k:r.k, id, why:str(d.why,300), ti:str(d.ti,80), s:str(d.s,30), p: d.p!=null ? Number(d.p) : null, o: d.o!=null ? Number(d.o) : null, href, ts:Date.parse(r.created_at), read:!!r.read};
@@ -3651,6 +3719,13 @@ const CONTACT_EMAIL = 'info@mtvare.store';
 const igLink = () => `<a class="link ig" href="https://www.instagram.com/${INSTAGRAM}/" target="_blank" rel="noopener">@${INSTAGRAM}</a> · <a class="link ig" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`;
 
 /* ---------- header / nav ---------- */
+/* the buyer pays this on top of the price; the database works out the same amount for every order */
+const FEE_PCT = 5, FEE_MADE = 3, FEE_MIN = 1.5;
+const feeOf = (price, made) => Math.max(FEE_MIN, Math.round(Math.round(price*100)*(made?FEE_MADE:FEE_PCT)/100)/100);
+const feeLbl = (price, fee) => { const x = fee/price*100, n = [FEE_PCT,FEE_MADE].find(y=>Math.abs(x-y)<.2); return n ? n+'%' : t('fee_min'); };
+const fmtT = n => { const x = Math.round(n*100)/100; return x%1 ? x.toLocaleString(lang==='ka'?'ka-GE':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' ₾' : fmt(x); };
+/* shown on the payment page once filled in; the bank checks these */
+const BIZ = {name:'', id:'', addr:'', phone:'', mail:'info@mtvare.store'};
 function headerHTML(minimal){
   const dark = isDark();
   const logo = `<a class="logo" href="#/" aria-label="${esc(APP_NAME)}"><span class="logo-mark" aria-hidden="true">${ICON.logo}</span></a>`;
@@ -3678,7 +3753,7 @@ function bottomHTML(){
     <a href="#/favorites"${cur('favorites')}>${ICON.heart}<span>${t('b_favs')}</span></a>
     <a class="sell-b" href="#/sell" aria-label="${esc(t('sell_title'))}"${cur('sell')}>${ICON.plus}<span>${t('sell')}</span></a>
     <a href="#/messages"${(n==='messages'||n==='chat')?' aria-current="true"':''}>${ICON.chat}<span>${t('b_msgs')}</span></a>
-    <a href="#/${session?'profile':'login'}"${(n==='profile'||n==='login')?' aria-current="true"':''}>${ICON.user}<span>${t('b_profile')}</span></a>`;
+    <a href="#/${session?'profile':'welcome'}"${(n==='profile'||n==='login'||n==='welcome')?' aria-current="true"':''}>${ICON.user}<span>${t('b_profile')}</span></a>`;
 }
 
 /* ---------- cards ---------- */
@@ -3693,7 +3768,7 @@ function cardHTML(it, o){
   return `<article class="card">
     <div class="card-media">${open}${media(it)}<span class="tag">${priceTxt}</span>${it.sample?`<span class="sample-tag">${t('sample')}</span>`:''}${!o.preview&&isSold(it.id)?`<span class="sample-tag sold-tag">${t('sold')}</span>`:it.hidden?`<span class="sample-tag">${t('it_hid')}</span>`:''}${close}
       ${o.preview?'':`<button class="heart" data-action="fav" data-id="${it.id}" aria-pressed="${fav}" aria-label="${esc((fav?t('fav_remove'):t('fav_add'))+(it.likes>0&&!it.sample?' ('+it.likes+')':''))}">${ICON.heart}${it.likes>0&&!it.sample?`<b>${it.likes}</b>`:''}</button>`}</div>
-    <div><h3 class="card-title">${esc(ttl(it))}</h3><p class="card-sub">${esc(sub)}</p>
+    <div><h3 class="card-title">${esc(ttl(it))}</h3><p class="card-sub">${esc(sub)}</p>${it.price?`<p class="card-fee">${t('fee_card',{p:fmtT(it.price+feeOf(it.price,made))})}</p>`:''}
       ${made?`<p class="card-mk">${makerTag(mp)}${it.stock>1?`<span>${t('mk_left',{n:it.stock})}</span>`:''}</p>`:`<p class="card-eco">${ICON.leaf}<span>${t('eco_mini',{co2:nf(ecoOf(it).co2)})}</span></p>`}
       <div class="card-seller"><span>${esc(it.seller)} · ${t('city_'+it.city)}</span></div></div>
     ${o.own&&ext.v2&&!isSold(it.id)?`<button class="btn btn-outline btn-block" data-action="edit" data-id="${it.id}">${t('it_edit')}</button>`:''}${o.own?`<button class="btn btn-danger btn-block" data-action="delete" data-id="${it.id}">${t('delete')}</button>`:''}
@@ -3732,7 +3807,7 @@ function filtered(){
 }
 function resultsHTML(){
   const list = filtered();
-  const sec = ui.mk!=='all' ? `<p class="mk-sec">${ICON[ui.mk==='woman'?'mkw':'mk']}<span>${t('mk_sec')}</span></p>` : '';
+  const sec = ui.mk!=='all' ? `<p class="mk-sec">${ICON.mk}<span>${t('mk_sec')}</span></p><button class="mk-sw" type="button" role="switch" data-action="mk-w" aria-checked="${ui.mk==='woman'}"><i></i><span>${t('mk_only_w')}</span></button>` : '';
   const bar = sec + (hasFilter() ? `<div class="savebar"><button class="btn btn-outline" data-action="save-search">${ICON.bookmark}${t('save_search')}</button></div>` : '');
   if(!list.length && ui.mk!=='all') return bar+`<div class="empty">${flourish()}<h3>${t('mk_none')}</h3><p>${t('mk_none_t')}</p><a class="btn btn-primary" href="#/profile">${t('mk_be')}</a></div>`;
   if(!list.length) return bar+`<div class="empty">${flourish()}<h3>${t('no_results')}</h3><p>${t('no_results_text')}</p>${hasFilter()?`<button class="btn btn-outline" data-action="clear">${t('clear')}</button>`:''}</div>`;
@@ -3762,7 +3837,6 @@ function filtersHTML(){
   const sel = (id,label,all,options) => `<div class="f-group"><label class="lbl" for="${id}">${label}</label><select class="in" id="${id}" data-field="${id}"><option value="all">${all}</option>${options}</select></div>`;
   const optList = (list,cur,fn) => list.map(v=>`<option value="${esc(v)}"${cur===v?' selected':''}>${esc(fn(v))}</option>`).join('');
   return `<div class="f-head"><h2>${t('filters')}</h2><button class="link" id="f-clear" data-action="clear"${hasFilter()?'':' hidden'}>${t('clear')}</button></div>
-  ${ext.v2?`<div class="f-group"><label class="lbl" for="f-mk">${t('mk_who')}</label><select class="in" id="f-mk" data-field="f-mk">${[['all','mk_any'],['maker','mk_all'],['woman','mk_women']].map(([v,k])=>`<option value="${v}"${ui.mk===v?' selected':''}>${t(k)}</option>`).join('')}</select></div>`:''}
   ${ui.dept==='all'?`<p class="hint">${t('filter_pick_cat')}</p>`:''}
   ${sel('f-type',t('type'),t('any_type'),typeOptions())}
   <div class="f-group"><label class="lbl" for="f-brand">${t('brand')}</label>${brandBox('f-brand',ui.brand,'f-brand',t('brand_search'))}</div>
@@ -3787,7 +3861,7 @@ function heroBg(){
   return list.length ? `<div class="hero-bg" aria-hidden="true">${Array.from({length:24},(_,k)=>`<i>${media(list[k%list.length]).replace(/ alt="[^"]*"/,' alt=""')}</i>`).join('')}</div>` : '';
 }
 function homeView(){
-  const chips = ['all'].concat(CAT_ORDER).map(d=>`<button class="pill" data-action="dept" data-dept="${d}" aria-pressed="${ui.dept===d&&(d!=='all'||ui.mk==='all')}">${d==='all'?t('nav_all'):t('dept_'+d)}</button>${d==='all'&&ext.v2?['maker','woman'].map(m=>`<button class="pill pill-mk${m==='woman'?' w':''}" data-action="mk" data-mk="${m}" aria-pressed="${ui.mk===m}">${ICON[m==='woman'?'mkw':'mk']}${t(m==='woman'?'mk_women':'mk_all')}</button>`).join(''):''}`).join('');
+  const chips = ['all'].concat(CAT_ORDER).map(d=>`<button class="pill" data-action="dept" data-dept="${d}" aria-pressed="${ui.dept===d&&(d!=='all'||ui.mk==='all')}">${d==='all'?t('nav_all'):t('dept_'+d)}</button>${d==='all'&&ext.v2?`<button class="pill pill-mk" data-action="mk" data-mk="maker" aria-pressed="${ui.mk!=='all'}">${ICON.mk}${t('mk_all')}</button>`:''}`).join('');
   const points = HERO_POINTS.map(([k,ic])=>`<li><span class="ic" aria-hidden="true">${ICON[ic]}</span><span>${t(k)}</span></li>`).join('');
   const note = siteNote && (siteNote[lang]||siteNote.ka||siteNote.en);
   return `${note?`<div class="site-note" role="status"><div class="wrap">${ICON.moonx}<span>${esc(note)}</span></div></div>`:''}<section class="hero">${heroBg()}<div class="wrap hero-in">
@@ -3844,7 +3918,7 @@ function itemView(id){
     : `<button class="btn btn-primary" data-action="buy" data-id="${it.id}">${price<it.price?t('buy_at',{p:fmt(price)}):t('buy')}</button><button class="btn btn-outline" data-action="offer-open" data-id="${it.id}">${t('offer_price')}</button><button class="btn btn-ghost" data-action="msg" data-id="${it.id}">${t('message')}</button>`;
   const e = ecoOf(it), r = ratingOf(it.seller);
   return `<div class="wrap detail"><div><div class="gallery-main">${main}</div>${thumbs}</div>
-    <div class="info"><h1>${esc(ttl(it))}</h1><div class="price-big">${fmt(it.price)}</div><div class="facts">${facts}</div>
+    <div class="info"><h1>${esc(ttl(it))}</h1><div class="price-big">${fmt(price)}</div><p class="fee-line"><span>${t('fee_line',{n:feeLbl(price,feeOf(price,made)),f:fmtT(feeOf(price,made)),p:fmtT(price+feeOf(price,made))})}</span>${infoBtn('fee')}</p><div class="facts">${facts}</div>
       ${it.hidden?`<div class="notice">${ICON.info}<span>${t('it_hidden')} ${igLink()}${(w=>w&&w.why?`<b class="n-why">${esc(t('why_l',{w:w.why}))}</b>`:'')(own&&serverNotifs.find(n=>n.k==='n_hidden'&&n.id===it.id))}</span></div>`:''}${made?`<div class="mk-box">${makerTag(mp)}<b>${esc(mp.mname)}</b><p class="mk-geo">${ICON.pin}${t('mk_hand')}</p><p>${t('mk_note')}</p></div>`:''}
       ${it.sample?`<div class="notice sample-note">${ICON.info}<span>${t('sample_note')}</span></div>`:''}
       <div class="buy-row">${buttons}<button class="btn btn-ghost" data-action="fav" data-id="${it.id}" aria-pressed="${fav}">${ICON.heart}${esc(fav?t('fav_remove'):t('fav_add'))}${it.likes>0&&!it.sample?` · ${it.likes}`:''}</button></div>
@@ -3853,7 +3927,7 @@ function itemView(id){
       <dl class="dgrid">${cell(t('colors'),colors)}${cell(t('material'),mats)}${x&&it.extra?cell(t('xl_'+x.k),extraLabel(x.k,it.extra)):''}${cell(t('weight'),it.weight?kgText(it.weight):'')}${cell(t('location'),t('city_'+it.city))}${cell(t('uploaded'),ageLabel(it))}${cell(t('measurements'),meas,true)}${own?cell(t('pack_h'),t('pack_'+TYPE_META[it.type].pack),true):''}</dl>
       ${dsc(it)?`<p class="desc">${esc(dsc(it))}</p>`:''}
       <div class="seller">${avatar(it.seller)}<div><a class="seller-link" href="${sellerHref(it.seller)}"><b>${esc(it.seller)}</b></a>${teamTag(PROF[it.sellerId])}<small>${r.n?`${starsHTML(r.avg)} ${Math.round(r.avg*10)/10} · ${r.n===1?t('review_1'):t('reviews_n',{n:r.n})}`:t('reviews_none')} · ${t('city_'+it.city)}</small></div></div>
-      <div class="item-tools"><button class="btn btn-outline" data-action="share" data-hash="#/item/${it.id}" data-title="${esc(ttl(it)+' – '+fmt(it.price))}">${AP_SHARE}${t('sh_item')}</button>${own||it.sample?'':`<button class="btn btn-ghost" data-action="watch" data-id="${it.id}" aria-pressed="${WATCH.get().includes(it.id)}">${ICON.bell}${t(WATCH.get().includes(it.id)?'watch_on':'watch_add')}</button>`}<button class="report-b" data-action="report-open" data-kind="item" data-id="${it.id}" aria-label="${esc(t('report_btn'))}" title="${esc(t('report_btn'))}">${ICON.flag}</button></div>
+      <div class="item-tools"><button class="btn btn-outline" data-action="share" data-hash="#/item/${it.id}" data-title="${esc(ttl(it)+' – '+fmt(it.price))}">${AP_SHARE}${t('sh_item')}</button>${own||it.sample?'':`<button class="btn btn-ghost" data-action="watch" data-id="${it.id}" aria-pressed="${WATCH.get().includes(it.id)}">${ICON.bell}${t(WATCH.get().includes(it.id)?'watch_on':'watch_add')}</button>`}<button class="report-b" data-action="report-open" data-kind="item" data-id="${it.id}" aria-label="${esc(t('report_btn'))}" title="${esc(t('report_btn'))}">${ICON.flag}</button>${ext.admin&&!own&&!it.sample&&!it.hidden?`<button class="btn btn-danger" data-action="adm-hide" data-id="${it.id}">${t('ad_hide')}</button>`:''}</div>
     </div></div>${similarHTML(it)}`;
 }
 /* same kind of thing first, then size, brand and a close price; real items come before samples */
@@ -3889,14 +3963,13 @@ const notice = key => `<div class="notice">${ICON.info}<span>${t(key)}</span></d
 function stepPanel(){
   const d = draft, s = ui.step;
   if(s===1) loadFaceKit().catch(()=>{});
-  if(s===1) return `${makerOf(session.id)&&!d.editId?`<section class="panel"><fieldset><legend style="font-size:18px">${t('mk_q')}</legend>${[['1','mk_new','mk'],['0','mk_old','loop']].map(([v,k,ic])=>`<label class="radio-card"><input type="radio" name="made" data-field="made" value="${v}"${(d.made?'1':'0')===v?' checked':''}><span class="ico">${ICON[ic]}</span><span><b>${t(k)}</b><small class="rc-s">${t(k+'_t')}</small></span></label>`).join('')}</fieldset></section>`:''}<section class="panel"><h2>${t('photos_h')}</h2><p class="sub">${t('photos_hint')}</p><div class="photos" id="photos">${photosHTML()}</div><p class="hint" id="photo-busy" role="status">${phWait.length?t('ph_go'):''}</p><p class="err" data-err="photo" id="photo-err" style="white-space:pre-line"${d.phErr?'':' hidden'}>${esc(d.phErr||'')}</p>
-      <div class="label-tip">${ICON.camera}<span><b>${t('label_tip_h')}</b>${t('label_tip')}</span></div>
+  if(s===1) return `<details class="panel pr-d"><summary>${t('pr_h')}</summary>${postRules()}</details>${makerOf(session.id)&&!d.editId?`<section class="panel"><fieldset><legend style="font-size:18px">${t('mk_q')}</legend>${[['1','mk_new','mk'],['0','mk_old','loop']].map(([v,k,ic])=>`<label class="radio-card"><input type="radio" name="made" data-field="made" value="${v}"${(d.made?'1':'0')===v?' checked':''}><span class="ico">${ICON[ic]}</span><span><b>${t(k)}</b><small class="rc-s">${t(k+'_t')}</small></span></label>`).join('')}</fieldset></section>`:''}<section class="panel"><h2>${t('photos_h')}</h2><p class="sub">${t('photos_hint')}</p><div class="photos" id="photos">${photosHTML()}</div><p class="hint" id="photo-busy" role="status">${phWait.length?t('ph_go'):''}</p><p class="err" data-err="photo" id="photo-err" style="white-space:pre-line"${d.phErr?'':' hidden'}>${esc(d.phErr||'')}</p>
+      <p class="label-s">${ICON.camera}<span><b>${t('label_tip_h')}.</b> ${t('label_tip')}</span></p>
       ${notice('photo_rules')}<p class="hint">${t('face_note')}</p>
       <label class="check"><input type="checkbox" data-field="own" data-focus="own"${d.own?' checked':''}><span>${t('own_check')}</span></label><p class="err" data-err="own" hidden></p></section>
     <section class="panel">
       ${fld('title',t('title'),`<input class="in" id="title" data-field="title" data-focus="title" maxlength="80" placeholder="${esc(t('title_ph'))}" value="${esc(d.title)}">`)}
       ${fld('desc',t('desc'),`<textarea class="in" id="desc" data-field="desc" data-focus="fur" maxlength="1000" placeholder="${esc(t('desc_ph'))}">${esc(d.desc)}</textarea>`,{key:'fur'})}
-      ${notice('fur_notice')}<p class="hint">${t('food_notice')}</p>
     </section>`;
   const types = d.dept ? DEPTS[d.dept] : [];
   const meta = d.type ? TYPE_META[d.type] : null;
@@ -3928,7 +4001,7 @@ function stepPanel(){
   return `<section class="panel">${fld('city',t('location'),`<select class="in" id="city" data-field="city">${opts(sortedCities(),d.city,v=>t('city_'+v))}</select>`)}</section>
     ${d.made?`<section class="panel">${fld('stock',t('mk_stock'),`<input class="in" id="stock" type="number" inputmode="numeric" min="1" max="99" step="1" data-field="stock" data-focus="stock" value="${esc(d.stock)}">`,{key:'stock',hint:t('mk_stock_h')})}</section>`:''}
     <section class="panel"><h2>${t('price')}</h2><p class="sub">${d.made?'':t('price_hint')}</p>
-      <div class="fld price-in"><label class="sr" for="price">${t('price')}</label><div class="unit"><input class="in" id="price" ${numIn} data-field="price" data-focus="price" value="${esc(numShow(d.price))}" placeholder="0"><span>₾</span></div><p class="err" data-err="price" hidden></p></div>
+      <div class="fld price-in"><label class="sr" for="price">${t('price')}</label><div class="unit"><input class="in" id="price" ${numIn} data-field="price" data-focus="price" value="${esc(numShow(d.price))}" placeholder="0"><span>₾</span></div><p class="err" data-err="price" hidden></p></div><p class="hint">${t(d.made?'fee_sell0':'fee_sell')}</p>
       ${d.made?'':`<div class="suggest" id="suggest" aria-live="polite">${suggestHTML()}</div>`}</section>
     <section class="panel"><label class="check" style="margin-top:0"><input type="checkbox" data-field="rules" data-focus="rules"${d.rules?' checked':''}><span>${t(d.made?'mk_rules':'rules_check')}</span></label><p class="err" data-err="rules" hidden></p><p class="hint" style="margin:10px 0 0"><a class="link" href="#/terms" data-action="to-terms" data-from="#/sell">${t('terms_read')}</a></p></section>`;
 }
@@ -4128,13 +4201,17 @@ function submitPassword(form){
     form.reset(); form.querySelectorAll('[data-pwnew]').forEach(pwUpdate); toast(t('pw_done'));
   });
 }
+function welcomeView(){
+  return `<div class="wl"><div class="wl-logo" role="img" aria-label="${esc(APP_NAME)}">${ICON.logo}</div><h1 class="slogan">${t('hero_title')}</h1><p class="sub">${t('wl_t')}</p>
+    <div class="wl-btns"><a class="btn btn-primary" href="#/register"><b>${t('wl_reg')}</b><small>${t('wl_reg_t')}</small></a><a class="btn btn-outline" href="#/login"><b>${t('wl_log')}</b><small>${t('wl_log_t')}</small></a></div></div>`;
+}
 function authView(mode){
   const reg = mode==='register', pre = ui.prefill||{};
   const good = ['confirm_sent','confirmed_now'].includes(ui.authNote);
   const note = ui.authNote && !good ? t(ui.authNote) : '';
   const again = !reg && pre.email && ['confirm_sent','err_confirm'].includes(ui.authNote);
-  return `<div class="auth"><div class="auth-side"><h2>${t('auth_side_title')}</h2><p>${t('auth_side_text')}</p><div class="hero-moon" aria-hidden="true">${ICON.logo}</div></div>
-    <div class="auth-main"><div class="auth-box"><h1>${reg?t('reg_title'):ui.authNote==='confirm_sent'?t('mail_title'):t('login_title')}</h1>
+  return `<div class="auth"><div class="auth-side"><h2 class="slogan">${t('auth_side_title')}</h2><p>${t('auth_side_text')}</p><div class="hero-moon" aria-hidden="true">${ICON.logo}</div></div>
+    <div class="auth-main"><div class="auth-box"><p class="slogan auth-sl">${t('hero_title')}</p><h1>${reg?t('reg_title'):ui.authNote==='confirm_sent'?t('mail_title'):t('login_title')}</h1>
       ${good?`<div class="notice" role="status" style="margin-top:14px">${ICON.info}<span>${t(ui.authNote,{email:esc(pre.email||'')})}</span></div>`:''}
       <div id="oauth">${oauthHTML()}</div>
       <form id="authform" data-mode="${mode}" novalidate>
@@ -4214,11 +4291,20 @@ const hhmm = ts => { const d=new Date(ts), now=new Date(); return d.toDateString
 const otherSide = c => session.id===c.buyer ? {id:c.sellerId, name:c.seller} : {id:c.buyer, name:c.buyerName};
 const chatHref = (c, forId) => forId===c.buyer ? '#/chat/'+c.item : '#/chat/'+c.item+'/'+encodeURIComponent(c.buyer);
 /* phone numbers and other messengers aren't allowed by the rules */
-const OUTSIDE = /whatsapp|viber|telegram|instagram|ვოტსაპ|ვაიბერ|ტელეგრამ|ინსტაგრამ|(\d[\s-]?){9,}/i;
+const OUTSIDE = /whatsapp|viber|telegram|instagram|ვოტსაპ|ვაიბერ|ტელეგრამ|ინსტაგრამ|(\d[\s-]?){9,}|(?:^|[^\d])(\+?995[^\da-zა-ჰ]{0,3})?5([^\da-zა-ჰ]{0,3}\d){8}(?!\d)/i;
+/* a number sent in pieces: "599 12", then "34 56" */
+const DIGITS = /^[\d\s+().\-\/]{1,24}$/;
+function splitPhone(c, text){
+  if(!DIGITS.test(text)) return false;
+  let all = text.replace(/\D/g,'');
+  const mine = (c ? c.msgs : []).filter(m=>m.by===session.id && m.type==='text' && Date.now()-m.ts<600000).slice(-5).reverse();
+  for(const m of mine){ if(!DIGITS.test(m.text||'')) break; all = String(m.text).replace(/\D/g,'')+all; if(/^(995)?5\d{8}$/.test(all)) return true; }
+  return false;
+}
 /* all three are checked again by the database */
 async function sendText(it, buyer, text){
   text = String(text||'').trim(); if(!text) return false;
-  if(OUTSIDE.test(text)){ toast(t('chat_outside')); return false; }
+  if(OUTSIDE.test(text) || splitPhone(getThread(it.id,buyer), text)){ toast(t('chat_outside')); return false; }
   pendingMsg(it, buyer, {type:'text', text}); updateChat();
   let ok = true;
   try{ await rpc('send_message', {p_item:it.id, p_buyer:buyer, p_body:text}); }catch(err){ ok = false; fail(err); }
@@ -4302,12 +4388,14 @@ function messagesView(){
   return `<div class="narrow"><h1>${t('nav_msgs')}</h1>${flourish()}${rows || `<div class="empty">${flourish()}<h3>${t('inbox_empty')}</h3><p>${t('inbox_empty_text')}</p><a class="btn btn-primary" href="#/">${t('hero_cta1')}</a></div>`}</div>`;
 }
 
+const postRules = () => `<div class="pr">${[['y',5],['n',7]].map(([k,n])=>`<div class="pr-${k}"><b>${t('pr_'+k)}</b><ul>${Array.from({length:n},(_,i)=>`<li>${t('pr_'+k+(i+1))}</li>`).join('')}</ul></div>`).join('')}</div><p class="pr-w"><b>${t('pr_wh')}</b></p><ol class="pr-s">${[1,2,3].map(i=>`<li>${t('pr_w'+i)}</li>`).join('')}</ol><p class="hint">${t('pr_w4')}</p>`;
 function termsView(){
-  const R=[1,18,15,2,3,21,4,8,9,10,17,19,20,16,22,23,24,5,11,25,12,13,6,7,14], D=[1,2,3,4,12,5,6,7,8,9,10,11];
+  const R=[26,28,27,1,18,15,2,3,21,4,8,9,10,17,19,20,16,22,23,24,5,11,25,12,13,6,7,14], D=[1,2,3,4,12,13,5,6,7,8,9,10,11];
   const back = ui.from ? `<a class="back" href="${ui.from}">← ${t(ui.from==='#/register'?'back_reg':ui.from==='#/sell'?'back_item':'back')}</a>` : '';
   return `<div class="narrow">${back}<h1>${t('terms_title')}</h1>${flourish()}<p class="sub" style="margin-bottom:16px">${t('terms_intro')}</p>
+    <section class="panel"><h2>${t('pr_h')}</h2>${postRules()}</section>
     <section class="panel"><h2>${t('rules_h')}</h2><ol class="terms-list" style="margin-top:14px">${R.map(i=>`<li>${t('r'+i)}</li>`).join('')}</ol></section>
-    <section class="panel"><h2>${t('data_title')}</h2><p class="sub" style="margin:6px 0 14px">${t('data_intro')}</p><ul class="terms-list">${D.map(i=>`<li>${t('d'+i)}</li>`).join('')}</ul><p class="hint">${t('contact_line')} ${igLink()}</p></section></div>`;
+    <section class="panel"><h2>${t('data_title')}</h2><p class="sub" style="margin:6px 0 14px">${t('data_intro')}</p><ul class="terms-list">${D.map(i=>`<li>${t('d'+i)}</li>`).join('')}</ul><p class="hint">${t('contact_line')} ${igLink()}</p></section><p><a class="link" href="#/pay">${t('py_t')}</a></p></div>`;
 }
 
 function howView(){
@@ -4351,7 +4439,7 @@ const FAQ = [
   a:{en:'No. Meeting in person and moving the conversation outside the chat are not allowed. Anything that happens outside the chat is not the app\'s responsibility.',ka:'არა. პირადი შეხვედრა და საუბრის ჩატის გარეთ გადატანა აკრძალულია. რაც ჩატის გარეთ ხდება, აპლიკაციის პასუხისმგებლობა არ არის.'}},
  {k:'username|nickname|rename|change name|my name|display name|სახელ|შევცვალო სახელი|მეტსახელ',
   q:{en:'How do I change my username?',ka:'როგორ შევცვალო სახელი?'},
-  a:{en:'Open Profile, edit the name field and save. Use letters and at least one number, for example nina24.',ka:'გახსენი პროფილი, შეცვალე სახელის ველი და შეინახე. გამოიყენე ასოები და მინიმუმ ერთი რიცხვი, მაგალითად nina24.'}},
+  a:{en:'Open Profile, edit the name field and save. Use letters and at least one number, for example maia24.',ka:'გახსენი პროფილი, შეცვალე სახელის ველი და შეინახე. გამოიყენე ასოები და მინიმუმ ერთი რიცხვი, მაგალითად maia24.'}},
  {k:'log out|logout|sign out|გასვლ|გამოსვლ|გავიდე|გამოვიდე',
   q:{en:'How do I log out?',ka:'როგორ გავიდე ანგარიშიდან?'},
   a:{en:'Open Profile and tap Log out at the very bottom.',ka:'გახსენი პროფილი და სულ ბოლოში დააჭირე „გასვლას“.'}},
@@ -4372,7 +4460,7 @@ const FAQ = [
   a:{en:'They are rough estimates of what making that item new would use. Buying it second-hand can save about that much. We also show the CO₂ as kilometres not driven by car. Tap the ? next to the numbers to learn more.',ka:'ეს არის უხეში შეფასება, რას დახარჯავდა ამ ნივთის ახლიდან დამზადება. მეორადის ყიდვით დაახლოებით ამდენი იზოგება. CO₂-ს მანქანით გაუვლელ კილომეტრებადაც ვაჩვენებთ. მეტის გასაგებად დააჭირე ? ნიშანს ციფრების გვერდით.'}},
  {k:'fee|commission|free|cost|charge|საკომისიო|უფასო|ღირს',
   q:{en:'Are there any fees?',ka:'არის რაიმე საკომისიო?'},
-  a:{en:'There are no fees during the pilot. If that ever changes, you\'ll see it clearly first.',ka:'საცდელ პერიოდში საკომისიო არ არის. თუ ეს შეიცვლება, წინასწარ და ნათლად გაცნობებთ.'}},
+  a:{en:'Adding items is free. The buyer pays 5% on top of the price of second-hand items and 3% on entrepreneurs\' work, at least 1.50 ₾. We call it the Moon share, and it covers the payment, the website and our help. The seller gets the full price. Online payment isn\'t open yet, so no money is taken now.',ka:'ნივთის ატვირთვა უფასოა. მყიდველს ფასს მეორად ნივთზე 5% ემატება, მეწარმის ნამუშევარზე 3%, მინიმუმ 1,50 ₾. ამას „მთვარის წილი“ ჰქვია და ფარავს გადახდის მომსახურებას, საიტის მუშაობასა და ჩვენს დახმარებას. გამყიდველი თავის ფასს სრულად იღებს. ონლაინ გადახდა ჯერ ჩართული არ არის, ამიტომ ახლა თანხა არ ჩამოგეჭრება.'}},
  {k:'language|georgian|english|translate|flag|ენა|ენის|ქართ|ინგლის|თარგმ|დროშა',
   q:{en:'How do I change the language?',ka:'როგორ შევცვალო ენა?'},
   a:{en:'Tap the flag at the top to open Settings and switch between Georgian and English.',ka:'ზედა მხარეს დააჭირე დროშას, გაიხსნება პარამეტრები და აირჩიე ქართული ან ინგლისური.'}},
@@ -4472,11 +4560,19 @@ function supHTML(){
   }
   if(ui.info){
     const li = ks => `<ul class="terms-list">${ks.map(k=>`<li>${t(k)}</li>`).join('')}</ul>`;
-    h += ui.info==='woman' ? modal('in-h', `<div class="mk-hero">${ICON.mkw}<h2 id="in-h">${t('mk_w')}</h2></div><p>${t('mk_woman_i')}</p><button class="btn btn-primary btn-block" data-action="modal-close">${t('eco_close')}</button>`, 'eco-modal')
-      : modal('in-h', `<div class="mk-hero">${ICON.mk}<h2 id="in-h">${t('mk_i_h')}</h2></div><p>${t('mk_i1')}</p><h3>${t('mk_i2h')}</h3>${li(['mk_g1','mk_g2','mk_g3','mk_g4'])}<h3>${t('mk_i3h')}</h3>${li(['mk_r1','mk_r2','mk_r3','mk_r4','mk_r5'])}<button class="btn btn-primary btn-block" data-action="modal-close" style="margin-top:14px">${t('eco_close')}</button>`, 'eco-modal');
+    h += ui.info==='fee' ? modal('in-h', `<div class="mk-hero">${ICON.moonx}<h2 id="in-h">${t('fee_n')}</h2></div><p>${t('fee_i1')}</p><h3>${t('fee_i2h')}</h3>${li(['fee_a1','fee_a2','fee_a3','fee_a4'])}<h3>${t('fee_i3h')}</h3><p>${t('fee_ex')}</p><p class="hint">${t('fee_i4')}</p><button class="btn btn-primary btn-block" data-action="modal-close" style="margin-top:14px">${t('eco_close')}</button>`, 'eco-modal')
+      : ui.info==='woman' ? modal('in-h', `<div class="mk-hero">${ICON.mkw}<h2 id="in-h">${t('mk_w')}</h2></div><p>${t('mk_woman_i')}</p><button class="btn btn-primary btn-block" data-action="modal-close">${t('eco_close')}</button>`, 'eco-modal')
+      : modal('in-h', `<div class="mk-hero">${ICON.mk}<h2 id="in-h">${t('mk_i_h')}</h2></div><p>${t('mk_i1')}</p><h3>${t('mk_i2h')}</h3>${li(['mk_g5','mk_g1','mk_g2','mk_g3','mk_g4'])}<h3>${t('mk_i3h')}</h3>${li(['mk_r1','mk_r2','mk_r3','mk_r4','mk_r5'])}<button class="btn btn-primary btn-block" data-action="modal-close" style="margin-top:14px">${t('eco_close')}</button>`, 'eco-modal');
   }
-  if(ui.hideItem && ui.adm && ui.adm.d){
-    const x = ui.adm.d.items.find(i=>i.id===ui.hideItem)||{};
+  if(ui.modUser){
+    const x = ui.modUser, k = {warn:'warn',maker_off:'off',suspend:'sus'}[x.what], m = ui.mod[x.id]||{};
+    h += modal('md-h', `<h2 id="md-h">${t('md_q_'+k,{name:esc(x.name)})}</h2><p class="sub" style="margin-bottom:12px">${t('md_t_'+k)}</p>${x.what!=='suspend'&&m.count>0?`<div class="notice" style="margin:0 0 14px">${ICON.info}<span>${t('md_next',{name:esc(x.name)})}</span></div>`:''}<form id="modform" novalidate><label class="lbl" for="md-text">${t('md_why')}</label>
+      <div class="hd-picks">${[1,2,3,4].map(n=>`<button class="pill" type="button" data-action="md-pick" data-n="${n}" aria-pressed="false">${t('ms_'+n)}</button>`).join('')}</div>
+      <textarea class="in" id="md-text" rows="4" maxlength="300" placeholder="${esc(t('md_ph'))}"></textarea><p class="err" data-err="form" hidden></p>
+      <div class="hero-btns" style="margin-top:14px"><button class="btn ${x.what==='suspend'?'btn-danger':'btn-primary'}" type="submit">${t(k==='warn'?'md_warn':k==='off'?'ad_moff':'md_sus')}</button>${closeBtn}</div></form>`);
+  }
+  if(ui.hideItem){
+    const x = (ui.adm && ui.adm.d && ui.adm.d.items.find(i=>i.id===ui.hideItem)) || findItem(ui.hideItem) || {};
     h += modal('hd-h', `<h2 id="hd-h">${t('hd_h')}</h2><p class="sub" style="margin-bottom:12px">${t('hd_sub',{t:esc(x.title||''),s:esc(x.seller||'—')})}</p><form id="hideform" novalidate><label class="lbl" for="hd-text">${t('hd_why')}</label>
       <div class="hd-picks">${[1,2,3,4,...(x.made?[5]:[]),6].map(n=>`<button class="pill" type="button" data-action="hd-pick" data-n="${n}" aria-pressed="false">${t('hs_'+n)}</button>`).join('')}</div>
       <textarea class="in" id="hd-text" rows="3" maxlength="300" placeholder="${esc(t('hd_ph'))}"></textarea><p class="hint" style="margin:8px 0 14px">${t('hd_note')}</p><p class="err" data-err="form" hidden></p>
@@ -4505,7 +4601,7 @@ function supHTML(){
       <div class="hero-btns"><button class="btn btn-primary" type="submit">${t('save_name')}</button>${closeBtn}</div></form>`);
   }
   if(ui.sampleNote){
-    h += modal('sm-h', `<h2 id="sm-h">${t('sample_h')}</h2><p class="sub" style="margin-bottom:14px">${t('sample_note')}</p><div class="hero-btns"><a class="btn btn-primary" href="#/sell">${t('hero_cta2')}</a>${closeBtn}</div>`);
+    h += modal('sm-h', `<h2 id="sm-h">${t('sample_h')}</h2><p class="sub" style="margin-bottom:14px">${t('sample_note')}</p><div class="hero-btns">${ui.sampleNote!==true?`<a class="btn btn-primary" data-action="modal-close" href="#/demo/${esc(ui.sampleNote)}">${t('py_demo')}</a>`:`<a class="btn btn-primary" href="#/sell">${t('hero_cta2')}</a>`}${closeBtn}</div>`);
   }
   return h;
 }
@@ -4558,6 +4654,7 @@ const fmtDate = ts => new Date(ts).toLocaleDateString(lang==='ka'?'ka-GE':'en-GB
 const daysLeft = ts => Math.max(0, Math.ceil((ts-Date.now())/DAY));
 function checkoutPrice(it){ const c=session&&getThread(it.id,session.id); return (c && c.deal) ? Math.min(c.deal,it.price) : it.price; }
 function notFoundView(){ return `<div class="wrap"><div class="empty">${flourish()}<h3>${t('not_found')}</h3><p>${t('not_found_text')}</p><a class="btn btn-primary" href="#/">${t('back_home')}</a></div></div>`; }
+const feeRows = (price, fee) => `<dl class="fee-rows"><div><dt>${t('fee_item')}</dt><dd>${fmtT(price)}</dd></div>${fee?`<div><dt>${t('fee_row',{n:feeLbl(price,fee)})} ${infoBtn('fee')}</dt><dd>${fmtT(fee)}</dd></div>`:''}</dl>`;
 function checkoutView(id){
   if(!session) return loginPrompt('#/checkout/'+id);
   const it = findItem(id); if(!it) return net.pub ? notFoundView() : loadingView();
@@ -4566,7 +4663,7 @@ function checkoutView(id){
   const ex = activeOrder(id); if(ex){ location.hash='#/order/'+ex.id; return ''; }
   if(it.sample) return `<div class="narrow"><h1>${t('buy_title')}</h1>${flourish()}<div class="notice">${ICON.info}<span>${t('sample_note')}</span></div><p><a class="link" href="#/item/${it.id}">${t('back')}</a></p></div>`;
   if(isSold(id)) return `<div class="narrow"><h1>${t('buy_title')}</h1>${flourish()}<div class="notice">${ICON.info}<span>${t('sold_text')}</span></div><p><a class="link" href="#/">${t('back_home')}</a></p></div>`;
-  const price = checkoutPrice(it);
+  const price = checkoutPrice(it), fee = feeOf(price, isMade(it));
   return `<div class="narrow"><h1>${t('buy_title')}</h1>${flourish()}
     <section class="panel"><h2>${t('co_summary')}</h2><div class="sum-row"><div class="sum-thumb">${media(it)}</div><div><b>${esc(ttl(it))}</b><div class="hint">${esc(it.seller)} · ${t('city_'+it.city)}</div></div><b class="sum-price">${fmt(price)}</b></div></section>
     <form id="coform" data-id="${esc(id)}" novalidate>
@@ -4574,9 +4671,9 @@ function checkoutView(id){
       ${fld('co-name',t('co_name'),`<input class="in" id="co-name" data-focus="name" autocomplete="name" maxlength="60">`,{key:'name'})}
       ${fld('co-city',t('co_city'),`<select class="in" id="co-city">${opts(sortedCities(),'tbilisi',v=>t('city_'+v))}</select>`,{key:'city'})}
       ${fld('co-address',t('co_address'),`<input class="in" id="co-address" data-focus="address" autocomplete="street-address" maxlength="100">`,{key:'address'})}</div></section>
-    <section class="panel"><h2>${t('co_payment')}</h2><div class="notice" style="margin-top:12px">${ICON.wallet}<span>${t('co_soon')}</span></div></section>
+    <section class="panel"><h2>${t('co_payment')}</h2><div class="notice" style="margin-top:12px">${ICON.wallet}<span>${t('co_soon')}</span></div><p class="hint" style="margin:10px 0 0"><a class="link" href="#/pay">${t('py_t')}</a></p></section>
     <section class="panel"><h2>${t('co_policy_h')}</h2><ul class="terms-list" style="margin-top:12px"><li>${t('co_p1',{n:SHIP_DAYS})}</li><li>${t('co_p2')}</li><li>${t('co_p3')}</li></ul></section>
-    <div class="co-total"><span>${t('co_total')}</span><b>${fmt(price)}</b></div>
+    ${feeRows(price, fee)}<dl class="fee-rows"><div><dt>${t('del_row')}</dt><dd>${t('del_v')}</dd></div></dl><div class="co-total"><span>${t('co_total')}</span><b>${fmtT(price+fee)}</b></div>
     <button class="btn btn-primary btn-block" type="submit">${t('co_place')}</button></form></div>`;
 }
 async function submitCheckout(f){
@@ -4602,6 +4699,36 @@ async function setOrder(id, to){
     toast(t({sent:'ord_sent_toast', done:'ord_done_toast', return:'ord_return_toast', cancelled:'ord_cancel_toast'}[to]));
   }catch(err){ fail(err); }
   await sync(); ui.busy = false; ui.confirmCancel=null; render(false);
+}
+
+/* ---------- payment terms and a test payment (nothing is charged, sent or saved) ---------- */
+function payView(){
+  const li = (p,l) => `<ul class="terms-list" style="margin-top:12px">${l.map(k=>`<li>${t(p+k,{n:SHIP_DAYS})}</li>`).join('')}</ul>`;
+  const biz = ['name','id','addr','phone','mail'].filter(k=>BIZ[k]).map(k=>`<div><dt>${t('py_'+k)}</dt><dd>${esc(BIZ[k])}</dd></div>`).join('');
+  return `<div class="narrow"><h1>${t('py_t')}</h1>${flourish()}<p class="sub" style="margin-bottom:16px">${t('py_i')}</p>
+    <section class="panel"><h2>${t('py_1h')}</h2>${li('py_1',['a','b','c'])}</section>
+    <section class="panel"><h2>${t('fee_n')}</h2><p>${t('fee_i1')}</p><p class="hint">${t('fee_ex')}</p><p class="hint">${t('fee_i4')}</p></section>
+    <section class="panel"><h2>${t('py_2h')}</h2>${li('py_2',['a','b'])}</section>
+    <section class="panel"><h2>${t('py_3h')}</h2>${li('py_3',['a','b','c','d','e','f'])}</section>
+    <section class="panel"><h2>${t('dm_t')}</h2><p class="sub">${t('py_demo_t')}</p><div class="hero-btns" style="margin-top:12px"><a class="btn btn-primary" href="#/demo">${t('py_demo')}</a></div></section>
+    <section class="panel"><h2>${t('py_4h')}</h2><dl class="fee-rows">${biz}</dl><p class="hint">${t('contact_line')} ${igLink()}</p></section></div>`;
+}
+function demoView(arg){
+  const it = SAMPLES.find(x=>x.id===arg) || SAMPLES[0];
+  if(!ui.demo || ui.demo.id!==it.id) ui.demo = {id:it.id, step:1, res:'', no:'TEST-'+Math.floor(1000+Math.random()*9000)};
+  const d = ui.demo, fee = feeOf(it.price, isMade(it)), sum = fmtT(it.price+fee), n = d.step;
+  const b = (to,key,cls) => `<button class="btn ${cls} btn-block" type="button" data-action="demo" data-to="${to}">${t(key)}</button>`;
+  const steps = `<ol class="steps">${[1,2,3].map(i=>`<li class="${i===n?'cur':i<n?'done':''}"><span class="n">${i}</span><span class="sl">${t('dm_'+i)}</span></li>`).join('')}</ol>`;
+  const row = (k,v) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
+  let body;
+  if(n===1) body = `<section class="panel"><h2>${t('co_summary')}</h2><div class="sum-row"><div class="sum-thumb">${media(it)}</div><div><b>${esc(ttl(it))}</b><div class="hint">${t('sample')}</div></div><b class="sum-price">${fmt(it.price)}</b></div>${feeRows(it.price,fee)}<dl class="fee-rows">${row(t('dm_del'),t('dm_del_v'))}${row(t('dm_to'),t('dm_to_v'))}</dl></section>
+      <form id="demoform" novalidate><section class="panel"><h2>${t('dm_m')}</h2><label class="radio-card"><input type="radio" name="m" checked><span class="ico">${ICON.wallet}</span><b>${t('dm_card')}</b></label>
+      <label class="check"><input type="checkbox" name="ok"><span>${t('dm_ok')} <a class="link" href="#/terms">${t('terms_title')}</a> · <a class="link" href="#/pay">${t('py_t')}</a></span></label><p class="err" data-err="ok" hidden></p></section>
+      <div class="co-total"><span>${t('co_total')}</span><b>${sum}</b></div><button class="btn btn-primary btn-block" type="submit">${t('dm_pay',{p:sum})}</button></form>`;
+  else if(n===2) body = `<section class="panel dm-bank"><h2>${t('dm_bank')}</h2><p class="sub">${t('dm_bank_t')}</p><dl class="fee-rows">${row(t('dm_num'),'0000 0000 0000 0000')}${row(t('co_total'),'<b>'+sum+'</b>')}</dl><div class="dm-b">${b('ok','dm_yes','btn-primary')}${b('no','dm_no','btn-outline')}${b('x','dm_x','btn-ghost')}</div></section>`;
+  else { const ok = d.res!=='no', back = d.res==='ref';
+    body = `<section class="panel dm-res ${ok?'ok':'bad'}"><span class="dm-ic">${ok?'✓':'✕'}</span><h2>${t(back?'dm_refd':ok?'dm_paid':'dm_fail')}</h2><p class="sub">${t(back?'dm_refd_t':ok?'dm_paid_t':'dm_fail_t')}</p>${ok?`<dl class="fee-rows">${row(t('dm_no_n'),d.no)}${row(t('dm_date'),fmtDate(Date.now()))}${row(t('fee_item'),fmtT(it.price))}${fee?row(t('fee_row',{n:feeLbl(it.price,fee)}),fmtT(fee)):''}${row(t('co_total'),'<b>'+sum+'</b>')}${row(t('dm_st'),t(back?'dm_refd':'dm_paid'))}</dl>`:''}<div class="dm-b">${ok&&!back?b('ref','dm_ref','btn-outline'):''}${ok?'':b('retry','dm_retry','btn-primary')}${b('again','dm_again',back?'btn-primary':'btn-ghost')}</div></section>`; }
+  return `<div class="narrow"><div class="dm-flag" role="note">${ICON.info}<span>${t('dm_b')}</span></div><h1>${t('dm_t')}</h1>${steps}<div style="height:14px"></div>${body}</div>`;
 }
 
 /* ---------- balance ---------- */
@@ -4635,7 +4762,7 @@ function sellerView(arg){
       <button class="report-b" data-action="report-open" data-kind="seller" data-id="${esc(name)}" aria-label="${esc(t('report_btn'))}" title="${esc(t('report_btn'))}">${ICON.flag}</button></div>
     ${pf.maker?`<div class="mk-box big"><b>${esc(pf.mname)}</b><p>${esc(pf.mabout)}</p></div>`:''}${pf.bio?`<p class="sl-bio">${esc(pf.bio)}</p>`:''}
     <div class="sl-acts">${ext.ready&&sid&&!self&&!blocks.includes(sid)?`<button class="btn ${follows.includes(sid)?'btn-outline':'btn-primary'}" data-action="follow" data-id="${sid}" aria-pressed="${follows.includes(sid)}">${t(follows.includes(sid)?'fo_on':'fo_add')}</button>`:''}<button class="btn btn-outline" data-action="share" data-hash="${esc(sellerHref(name))}" data-title="${esc(name)}">${AP_SHARE}${t('sh_item')}</button>${ext.ready&&sid&&!self&&session?`<button class="btn btn-ghost" data-action="block" data-id="${sid}">${t(blocks.includes(sid)?'bl_off':'bl_add')}</button>`:''}</div>
-    ${blocks.includes(sid)?`<div class="notice">${ICON.info}<span>${t('bl_here')}</span></div>`:''}
+    ${blocks.includes(sid)?`<div class="notice">${ICON.info}<span>${t('bl_here')}</span></div>`:''}${self?'':modPanel(sid,name)}
     ${flourish()}<h2>${t('seller_items',{name:esc(name)})}</h2>${live.length?`<div class="grid">${live.map(i=>cardHTML(i)).join('')}</div>`:`<p class="sub">${t('seller_none')}</p>`}
     <h2 style="margin-top:32px">${t('reviews_h')}</h2>${form}${revs.length?`<ul class="revs">${revs.map(reviewHTML).join('')}</ul>`:`<p class="sub">${t('reviews_none')}</p>`}</div>`;
 }
@@ -4700,7 +4827,7 @@ function orderView(oid){
   const chatLink = o.itemId && findItem(o.itemId) ? `<p style="margin:6px 0 0"><a class="link" href="#/chat/${esc(o.itemId)}${selling?'/'+encodeURIComponent(o.buyer):''}">${t('open_chat')}</a></p>` : '';
   const e = ecoOf(o.item);
   return `<div class="narrow"><a class="link" href="#/orders" style="display:inline-block;margin-bottom:10px">${t('ord_back')}</a><h1>${esc(ttl(o.item))}</h1>${flourish()}
-    <section class="panel"><div class="sum-row" style="margin-top:0"><div class="sum-thumb">${media(o.item)}</div><div><span class="status${bad?'':' ok'}">${t('ord_status_'+o.status)}</span><div class="hint" style="margin-top:6px">${t('ord_placed',{d:fmtDate(o.ts)})}</div></div><b class="sum-price">${fmt(o.price)}</b></div>
+    <section class="panel"><div class="sum-row" style="margin-top:0"><div class="sum-thumb">${media(o.item)}</div><div><span class="status${bad?'':' ok'}">${t('ord_status_'+o.status)}</span><div class="hint" style="margin-top:6px">${t('ord_placed',{d:fmtDate(o.ts)})}</div></div><b class="sum-price">${fmtT(selling?o.price:o.price+o.fee)}</b></div>${!selling&&o.fee?feeRows(o.price,o.fee):''}
       ${track}<p style="margin:16px 0 0">${info}</p>${selling&&o.status==='placed'?`<div class="notice" style="margin-top:14px">${ICON.box}<span><b>${t('pack_h')}:</b> ${t('pack_'+TYPE_META[o.item.type].pack)}</span></div>`:''}${act}</section>
     <section class="panel"><p class="hint" style="margin:0">${selling?t('sale_to',{n:esc(o.ship.name)}):''} ${t('ord_to',{a:esc(o.ship.address+', '+t('city_'+o.ship.city))})}</p>${chatLink}</section>
     ${o.status==='cancelled'||o.item.made?'':`<div class="eco">${ICON.leaf}<p>${t('eco_line',{co2:nf(e.co2),water:nf(e.water)})}</p>${ecoBtn()}</div>`}</div>`;
@@ -4710,7 +4837,7 @@ function ordersView(){
   if(!net.mine) return loadingView();
   const list = myOrders(), sales = mySales();
   const kept = list.filter(o=>o.status!=='cancelled' && !o.item.made).map(o=>o.item), e = ecoSum(kept);
-  const row = o => `<a class="thread-row" href="#/order/${o.id}"><span class="t-thumb">${media(o.item)}</span><div class="t-main"><b>${esc(ttl(o.item))}</b><span>${t('ord_status_'+o.status)} · ${fmt(o.price)}</span></div><time>${fmtDate(o.ts)}</time></a>`;
+  const row = o => `<a class="thread-row" href="#/order/${o.id}"><span class="t-thumb">${media(o.item)}</span><div class="t-main"><b>${esc(ttl(o.item))}</b><span>${t('ord_status_'+o.status)} · ${fmtT(o.sellerId===session.id?o.price:o.price+o.fee)}</span></div><time>${fmtDate(o.ts)}</time></a>`;
   return `<div class="narrow"><h1>${t('ord_title')}</h1>${flourish()}${kept.length?`<div class="eco" style="margin-top:0">${ICON.leaf}<p>${t('eco_line',{co2:nf(e.co2),water:nf(e.water)})}</p>${ecoBtn()}</div>`:''}
     ${sales.length?`<h2 style="margin-bottom:6px">${t('sales_h')}</h2>${sales.map(row).join('')}<h2 style="margin:24px 0 6px">${t('buys_h')}</h2>`:''}
     ${list.map(row).join('') || `<div class="empty">${flourish()}<h3>${t('ord_empty')}</h3><p>${t('ord_empty_text')}</p><a class="btn btn-primary" href="#/">${t('hero_cta1')}</a></div>`}</div>`;
@@ -4855,7 +4982,7 @@ function makerPanel(){
       <label class="check"><input type="checkbox" name="agree" data-focus="agree"${on?' checked':''}><span>${t('mk_agree')}</span></label><p class="err" data-err="agree" hidden></p>
       <div class="notice">${ICON.info}<span>${t('mk_r2')}</span></div>
       <p class="err" data-err="form" hidden></p><div class="hero-btns"><button class="btn btn-primary" type="submit">${t('mk_save')}</button>${on?`<button class="link" type="button" data-action="mk-stop">${t('mk_stop')}</button>`:''}</div></form>`;
-  return `<section class="panel mk-panel"><h2>${ICON[p.woman?'mkw':'mk']}<span>${t(on?'mk_mine':'mk_be')}</span> ${infoBtn('maker')}</h2>${on?`<p class="sub"><b>${esc(p.mname)}</b> · <a class="link" href="${sellerHref(session.name)}">${t('mk_page')}</a></p>`:`<p class="sub">${t('mk_text')}</p>`}
+  return `<section class="panel mk-panel"><h2>${ICON[p.woman?'mkw':'mk']}<span>${t(on?'mk_mine':'mk_be')}</span> ${infoBtn('maker')}</h2>${on?`<p class="sub"><b>${esc(p.mname)}</b> · <a class="link" href="${sellerHref(session.name)}">${t('mk_page')}</a></p>`:`<p class="sub">${t('mk_text')}</p>`}<p class="mk-free">${ICON.mk}<span>${t('mk_free')}</span></p>
     ${ui.mkOpen?form:`<div class="hero-btns"><button class="btn ${on?'btn-outline':'btn-primary'}" data-action="mk-open">${t(on?'mk_edit':'mk_btn')}</button></div>`}</section>`;
 }
 function submitMaker(form){
@@ -4876,19 +5003,40 @@ async function loadAdmin(){
 async function adminDo(what, id, on){
   if(ui.busy) return; ui.busy = true;
   try{ await rpc('admin_do', {p_what:what, p_id:String(id), p_on:on}); toast(t('ad_ok')); }catch(e){ fail(e); }
-  ui.busy = false; await loadAdmin(); sync();
+  ui.busy = false; if(ui.mod[id]) loadMod(id); await loadAdmin(); sync();
 }
 async function submitHide(form){
   const x = ui.hideItem, why = $('#hd-text').value.trim(); if(!x) return;
   return busyForm(form, async()=>{ await rpc('admin_hide', {p_id:x, p_why:why}); closeModals(); updateSup(); toast(t('ad_ok')); await loadAdmin(); sync(); });
 }
+/* what an admin sees on somebody's profile */
+async function loadMod(id){
+  ui.mod[id] = ui.mod[id]||{};
+  try{ ui.mod[id] = Object.assign({ok:true}, await rpc('admin_user', {p_id:id})); }catch(e){ ui.mod[id] = {err:errKey(e)}; }
+  if(routeParts().name==='seller') render(false);
+}
+function modPanel(id, name){
+  if(!ext.admin || !UUID.test(id) || (PROF[id]||{}).team) return '';
+  const m = ui.mod[id]; if(!m) setTimeout(()=>loadMod(id),0);
+  const b = (what,key,cls) => `<button class="btn ${cls}" data-action="mod-open" data-what="${what}" data-id="${id}" data-name="${esc(name)}">${t(key)}</button>`;
+  const undo = (what,key) => `<button class="btn btn-outline" data-action="adm" data-what="${what}" data-id="${id}" data-on="">${t(key)}</button>`;
+  const w = m&&m.ok ? arr(m.warnings) : [];
+  return `<section class="panel mod"><h2>${ICON.moonx}${t('md_h')}</h2>${m&&m.err?`<p class="err">${t(m.err)}</p>`:!m||!m.ok?`<p class="sub">${t('loading')}</p>`:`${m.suspended?`<p><span class="status">${t('md_k_suspend')}</span></p>`:''}${w.length?`<p class="sub">${t('md_n',{n:m.count})}</p><ul class="mod-l">${w.map(x=>`<li><b>${t('md_k_'+x.kind)}</b> · ${fmtDate(Date.parse(x.at))}<br>${esc(str(x.why,300))}</li>`).join('')}</ul>`:`<p class="sub">${t('md_none')}</p>`}
+    <div class="adm-b">${b('warn','md_warn','btn-outline')}${m.maker?b('maker_off','md_off','btn-outline'):m.maker_off?undo('maker_off','ad_mon'):''}${m.suspended?undo('suspend','md_unsus'):b('suspend','md_sus','btn-danger')}</div>`}</section>`;
+}
+async function submitMod(form){
+  const x = ui.modUser, why = $('#md-text').value.trim(); if(!x) return;
+  if(why.length<5){ fieldError(form,'form','err_md'); return; }
+  return busyForm(form, async()=>{ await rpc('admin_act', {p_id:x.id, p_what:x.what, p_why:why}); closeModals(); updateSup(); toast(t('md_ok')); await sync(); await loadMod(x.id); if(ui.adm) await loadAdmin(); });
+}
 function admList(){
   const a = ui.adm, d = a.d, q = (a.q||'').trim().toLowerCase(), day = x => fmtDate(Date.parse(x));
   const b = (what,id,on,key,ask,name,cls) => what==='hide'&&on ? `<button class="btn ${cls||'btn-outline'}" data-action="adm-hide" data-id="${esc(id)}">${t(key)}</button>` : `<button class="btn ${cls||'btn-outline'}" data-action="adm" data-what="${what}" data-id="${esc(id)}" data-on="${on?1:''}"${ask?` data-ask="${ask}" data-name="${esc(name||'')}"`:''}>${t(key)}</button>`;
+  const md = (p,what,key,cls) => `<button class="btn ${cls||'btn-outline'}" data-action="mod-open" data-what="${what}" data-id="${esc(p.id)}" data-name="${esc(p.name)}">${t(key)}</button>`;
   let rows = [];
   if(a.tab==='reports') rows = d.reports.map(x=>{ const it = x.kind==='item' ? d.items.find(i=>i.id===x.target) : null, p = d.people.find(y=>x.kind==='item' ? it && y.name===it.seller : y.id===x.target);
-    return `<li class="${x.done?'dim':''}"><div><b>${t('rep_'+x.reason)}</b><p>${esc(x.target_name||'')}</p>${x.note?`<p>„${esc(x.note)}“</p>`:''}<small>${esc(x.reporter_name||'—')} · ${day(x.created_at)}</small></div><div class="adm-b">${it&&!it.hidden?`<a class="btn btn-outline" href="#/item/${esc(it.id)}">${t('ad_see')}</a>${b('hide',it.id,true,'ad_hide','ad_hide_q')}`:''}${p?`<a class="btn btn-outline" href="${sellerHref(p.name)}">${esc(p.name)}</a>`:''}${p&&p.maker&&!p.team?b('maker_off',p.id,true,'ad_moff','ad_moff_q',p.name):''}${b('report',x.id,!x.done,x.done?'ad_undo':'ad_done','','','btn-primary')}</div></li>`; });
-  if(a.tab==='people') rows = d.people.filter(p=>!q || (p.name+' '+p.maker_name).toLowerCase().includes(q)).slice(0,100).map(p=>`<li><div><a class="link" href="${sellerHref(p.name)}"><b>${esc(p.name)}</b></a> ${p.team?teamTag({team:true}):''}${p.maker?makerTag({maker:true,woman:p.maker_woman}):''}${p.suspended?`<span class="status">${t('ad_is_sus')}</span>`:''}${p.maker_off?`<span class="status">${t('ad_is_off')}</span>`:''}${p.maker_name?`<p>${esc(p.maker_name)}</p>`:''}<small>${t('ad_items_n',{n:p.items})} · ${day(p.at)}</small></div>${p.team?'':`<div class="adm-b">${p.maker?b('maker_off',p.id,true,'ad_moff','ad_moff_q',p.name):''}${p.maker_off?b('maker_off',p.id,false,'ad_mon'):''}${p.suspended?b('suspend',p.id,false,'ad_unsus'):b('suspend',p.id,true,'ad_sus','ad_sus_q',p.name,'btn-danger')}</div>`}</li>`);
+    return `<li class="${x.done?'dim':''}"><div><b>${t('rep_'+x.reason)}</b><p>${esc(x.target_name||'')}</p>${x.note?`<p>„${esc(x.note)}“</p>`:''}<small>${esc(x.reporter_name||'—')} · ${day(x.created_at)}</small></div><div class="adm-b">${it&&!it.hidden?`<a class="btn btn-outline" href="#/item/${esc(it.id)}">${t('ad_see')}</a>${b('hide',it.id,true,'ad_hide','ad_hide_q')}`:''}${p?`<a class="btn btn-outline" href="${sellerHref(p.name)}">${esc(p.name)}</a>`:''}${p&&!p.team?md(p,'warn','md_warn'):''}${p&&p.maker&&!p.team?md(p,'maker_off','ad_moff'):''}${b('report',x.id,!x.done,x.done?'ad_undo':'ad_done','','','btn-primary')}</div></li>`; });
+  if(a.tab==='people') rows = d.people.filter(p=>!q || (p.name+' '+p.maker_name).toLowerCase().includes(q)).slice(0,100).map(p=>`<li><div><a class="link" href="${sellerHref(p.name)}"><b>${esc(p.name)}</b></a> ${p.team?teamTag({team:true}):''}${p.maker?makerTag({maker:true,woman:p.maker_woman}):''}${p.suspended?`<span class="status">${t('ad_is_sus')}</span>`:''}${p.maker_off?`<span class="status">${t('ad_is_off')}</span>`:''}${p.maker_name?`<p>${esc(p.maker_name)}</p>`:''}<small>${t('ad_items_n',{n:p.items})} · ${day(p.at)}</small></div>${p.team?'':`<div class="adm-b">${p.suspended?'':md(p,'warn','md_warn')}${p.maker?md(p,'maker_off','ad_moff'):''}${p.maker_off?b('maker_off',p.id,false,'ad_mon'):''}${p.suspended?b('suspend',p.id,false,'md_unsus'):md(p,'suspend','md_sus','btn-danger')}</div>`}</li>`);
   if(a.tab==='items') rows = d.items.filter(i=>!q || (i.title+' '+i.seller).toLowerCase().includes(q)).slice(0,100).map(i=>`<li><div><b>${esc(i.title)}</b><p>${fmt(i.price)} · ${esc(i.seller||'')}</p><small>${i.sold?t('sold')+' · ':''}${i.hidden?t('it_hid')+' · ':''}${i.made?t('mk_one')+' · ':''}${day(i.at)}</small></div><div class="adm-b">${i.hidden?'':`<a class="btn btn-outline" href="#/item/${esc(i.id)}">${t('ad_see')}</a>`}${i.hidden?b('hide',i.id,false,'ad_show'):b('hide',i.id,true,'ad_hide','ad_hide_q','','btn-danger')}</div></li>`);
   if(a.tab==='orders') rows = d.orders.map(o=>`<li class="${o.status==='cancelled'?'dim':''}"><div><b>${esc(o.title||'')}</b> <span class="status${o.status==='return'?'':' ok'}">${t('ord_status_'+o.status)}</span><p>${t('ad_from',{b:esc(o.buyer||'—'),s:esc(o.seller||'—')})}</p><small>${fmt(o.price)} · ${day(o.at)}</small></div></li>`);
   return rows.length ? `<ul class="adm-l">${rows.join('')}</ul>` : `<div class="empty small">${flourish()}<h3>${t('ad_none')}</h3></div>`;
@@ -4926,10 +5074,10 @@ function loadingView(){ return `<div class="wrap"><div class="empty">${flourish(
 function render(top){
   const y = window.scrollY;
   const {name,arg} = routeParts();
-  if((name==='login'||name==='register') && session){ location.hash='#/'; return; }
+  if((name==='login'||name==='register'||name==='welcome') && session){ location.hash='#/'; return; }
   /* signed in with Google or Facebook but not yet past the two agreements */
   const gateNow = !!session && session.agreed===false && !['terms','how','faq','settings'].includes(name);
-  const needAuth = gateNow||name==='login'||name==='register'||(name==='profile'&&!session);
+  const needAuth = gateNow||name==='login'||name==='register'||name==='welcome'||(name==='profile'&&!session);
   document.documentElement.lang = lang;
   applyTheme();
   $('#skip').textContent = t('skip');
@@ -4938,7 +5086,7 @@ function render(top){
   $('#bottom').setAttribute('aria-label', APP_NAME);
   { const i = [[''],['favorites'],['messages','chat'],['profile','login']].findIndex(x=>x.includes(name)); if(i<0) $('#bottom').removeAttribute('data-i'); else $('#bottom').dataset.i = i; }
   let html;
-  if(needAuth) html = gateNow||ui.pending ? gateView() : authView(name==='register'?'register':'login');
+  if(needAuth) html = gateNow||ui.pending ? gateView() : name==='welcome'||name==='profile' ? welcomeView() : authView(name==='register'?'register':'login');
   else switch(name){
     case 'sell': html = sellView(); if(session) setTimeout(warmPhotos, 300); break;
     case 'settings': html = settingsView(); break;
@@ -4957,12 +5105,14 @@ function render(top){
     case 'chat': html = chatView(arg); break;
     case 'checkout': html = checkoutView(arg); break;
     case 'orders': html = ordersView(); break;
+    case 'pay': html = payView(); break;
+    case 'demo': html = demoView(arg); break;
     case 'order': html = orderView(arg); break;
     case 'balance': html = balanceView(); break;
     default: html = homeView();
   }
   const offline = net.error && !needAuth && name!=='chat' ? `<div class="wrap"><div class="notice db-err" role="status">${ICON.info}<span>${t(net.error)}</span><button class="btn btn-outline" data-action="retry">${t('retry')}</button></div></div>` : '';
-  $('#app').innerHTML = offline + html + ((needAuth||name==='chat') ? '' : `<footer class="foot">${ornament()}<div class="wrap">© 2026 ${esc(APP_NAME)} · ${t('footer')} · <a href="#/how">${t('tab_how')}</a> · <a href="#/app">${t('tab_app')}</a> · <a href="#/terms">${t('terms_title')}</a> · <a href="#/faq">${t('faq_link')}</a> · ${igLink()}</div></footer>`);
+  $('#app').innerHTML = offline + html + ((needAuth||name==='chat') ? '' : `<footer class="foot">${ornament()}<div class="wrap">© 2026 ${esc(APP_NAME)} · ${t('footer')} · <a href="#/how">${t('tab_how')}</a> · <a href="#/app">${t('tab_app')}</a> · <a href="#/terms">${t('terms_title')}</a> · <a href="#/pay">${t('py_t')}</a> · <a href="#/faq">${t('faq_link')}</a> · ${igLink()}</div></footer>`);
   document.title = APP_NAME + ' – ' + t('footer');
   { const rk=name+'/'+arg; if(top && rk!==lastRK && !document.startViewTransition){ const a=$('#app'); a.classList.remove('enter'); void a.offsetWidth; a.classList.add('enter'); } lastRK=rk; }
   updateSup();
@@ -5096,17 +5246,17 @@ function addPhotos(files){
 }
 /* ---------- events ---------- */
 function resetFilters(){ ui.q=''; ui.dept='all'; ui.type='all'; ui.conds=[]; ui.min=''; ui.max=''; ui.colors=[]; ui.city='all'; ui.sort='new'; ui.brand=''; ui.size='all'; ui.mat='all'; ui.posted='all'; ui.extra='all'; ui.mk='all'; }
-function closeModals(){ ui.info=null; ui.hideItem=null; ui.ecoOpen=false; ui.reportOpen=null; ui.offerItem=null; ui.priceItem=null; ui.sampleNote=false; }
-const modalOpen = () => ui.info||ui.hideItem||ui.ecoOpen||ui.reportOpen||ui.offerItem||ui.priceItem||ui.sampleNote;
+function closeModals(){ ui.modUser=null; ui.info=null; ui.hideItem=null; ui.ecoOpen=false; ui.reportOpen=null; ui.offerItem=null; ui.priceItem=null; ui.sampleNote=false; }
+const modalOpen = () => ui.modUser||ui.info||ui.hideItem||ui.ecoOpen||ui.reportOpen||ui.offerItem||ui.priceItem||ui.sampleNote;
 const calm = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 /* cross-fade from what is on screen to what comes next, where the browser can */
 function smooth(fn, soft){
   if(!document.startViewTransition || calm() || document.hidden){ fn(); return; }
-  const root = document.documentElement; root.classList.toggle('vt-soft', !!soft);
+  const root = document.documentElement; root.classList.toggle('vt-soft', !!soft); root.classList.toggle('vt-lang', soft==='lang');
   const v = document.startViewTransition(fn);
   v.ready.catch(()=>{}); v.finished.catch(()=>{}); v.updateCallbackDone.catch(e=>console.error(e));
 }
-function needLogin(next){ ui.next=next; toast(t('login_needed')); location.hash='#/login'; }
+function needLogin(next){ ui.next=next; toast(t('login_needed')); location.hash='#/welcome'; }
 document.addEventListener('input', e=>{ const el = e.target; if(!el.matches || !el.matches('[data-num]')) return; const v = el.value.replace(/[^0-9.,]/g,'').replace(/^([^.,]*[.,])(.*)$/,(m,a,b)=>a+b.replace(/[.,]/g,'')); if(v!==el.value) el.value = v; }, true);
 document.addEventListener('toggle', e=>{ if(e.target.classList && e.target.classList.contains('imp-d')) ui.impOpen = e.target.open; }, true);
 document.addEventListener('mousedown', e=>{ if(e.target.closest('.combo-list')) e.preventDefault(); });
@@ -5126,7 +5276,8 @@ document.addEventListener('click', e=>{
   const el = e.target.closest('[data-action]'); if(!el) return;
   const a = el.dataset.action;
   switch(a){
-    case 'mk': ui.mk = ui.mk===el.dataset.mk ? 'all' : el.dataset.mk; smooth(()=>render(false), true); break;
+    case 'mk-w': ui.mk = ui.mk==='woman' ? 'maker' : 'woman'; smooth(()=>render(false), true); break;
+    case 'mk': ui.mk = ui.mk!=='all' ? 'all' : 'maker'; smooth(()=>render(false), true); break;
     case 'dept': if(el.dataset.dept==='all') ui.mk='all'; ui.dept=el.dataset.dept; ui.type='all'; ui.size='all'; ui.mat='all'; ui.extra='all'; ui.brand=''; smooth(()=>render(false), true); break;
     case 'browse': e.preventDefault(); $('#items').scrollIntoView({behavior:'smooth'}); break;
     case 'clear': resetFilters(); render(false); break;
@@ -5136,8 +5287,8 @@ document.addEventListener('click', e=>{
     case 'photo': ui.pi = +el.dataset.i; render(false); break;
     case 'buy': case 'msg': case 'offer-open': {
       const it=findItem(el.dataset.id); if(!it) break;
-      if(!session){ needLogin('#/item/'+it.id); break; }
-      if(it.sample){ ui.sampleNote=true; updateSup(); break; }
+      if(!session && !(it.sample && a==='buy')){ needLogin('#/item/'+it.id); break; }
+      if(it.sample){ ui.sampleNote=a==='buy'?it.id:true; updateSup(); break; }
       if(a==='buy') location.hash='#/checkout/'+it.id;
       else if(a==='msg') location.hash='#/chat/'+it.id;
       else if(!isOwn(it)){ ui.offerItem={id:it.id,buyer:session.id}; updateSup(); const o=$('#offin'); if(o) o.focus({preventScroll:true}); }
@@ -5169,6 +5320,7 @@ document.addEventListener('click', e=>{
     case 'report-open': if(ext.ready && !session){ needLogin(location.hash); break; } ui.reportOpen={kind:el.dataset.kind,id:el.dataset.id}; updateSup(); break;
     case 'report-copy': { const box=$('#rp-out'); if(!box) break; const fallback=()=>{ box.focus(); box.select(); };
       try{ navigator.clipboard.writeText(box.value).then(()=>toast(t('copied')),fallback); }catch(err){ fallback(); } break; }
+    case 'demo': { const d=ui.demo, to=el.dataset.to; if(!d) break; if(to==='again'){ const id=d.id; ui.demo={id, step:1, res:'', no:'TEST-'+Math.floor(1000+Math.random()*9000)}; } else if(to==='x') d.step=1; else if(to==='retry') d.step=2; else { d.step=3; d.res=to; } smooth(()=>render(true), true); break; }
     case 'rate-set': ui.rate=+el.dataset.n; { const f=el.closest('form'), txt=f.querySelector('#rv-text').value; render(false); const nt=$('#rv-text'); if(nt) nt.value=txt; } break;
     case 'faq-ask': { const i=+el.dataset.i; if(FAQ[i]) askSupport(FAQ[i].q[lang]||FAQ[i].q.en,i); break; }
     case 'support-open': ui.sup.open=!ui.sup.open; updateSup(true); break;
@@ -5179,6 +5331,8 @@ document.addEventListener('click', e=>{
     case 'edit': startEdit(el.dataset.id); break;
     case 'edit-x': { const id = draft.editId; draft = newDraft(); ui.step = 1; location.hash = '#/item/'+id; break; }
     case 'adm-tab': ui.adm.tab = el.dataset.tab; ui.adm.q = ''; render(true); break;
+    case 'mod-open': ui.modUser = {id:el.dataset.id, what:el.dataset.what, name:el.dataset.name}; if(!ui.mod[el.dataset.id]) loadMod(el.dataset.id).then(()=>{ if(ui.modUser && !$('#md-text').value) updateSup(); }); updateSup(); break;
+    case 'md-pick': { const x=$('#md-text'); x.value = t('mt_'+el.dataset.n); { const er=document.querySelector('#modform .err'); if(er) er.hidden = true; } document.querySelectorAll('[data-action="md-pick"]').forEach(b=>b.setAttribute('aria-pressed', b===el)); break; }
     case 'adm-hide': ui.hideItem = el.dataset.id; updateSup(); break;
     case 'hd-pick': { const x=$('#hd-text'); x.value = t('hd_'+el.dataset.n); document.querySelectorAll('[data-action="hd-pick"]').forEach(b=>b.setAttribute('aria-pressed', b===el)); break; }
     case 'adm': if(!el.dataset.ask || window.confirm(t(el.dataset.ask,{name:el.dataset.name}))) adminDo(el.dataset.what, el.dataset.id, !!el.dataset.on); break;
@@ -5261,6 +5415,8 @@ document.addEventListener('submit', e=>{
   else if(f.id==='aboutform'){ submitAbout(f); }
   else if(f.id==='makerform'){ submitMaker(f); }
   else if(f.id==='hideform'){ submitHide(f); }
+  else if(f.id==='modform'){ submitMod(f); }
+  else if(f.id==='demoform'){ if(!f.querySelector('[name=ok]').checked){ fieldError(f,'ok','err_dm'); return; } ui.demo.step = 2; render(true); }
   else if(f.id==='noteform'){ busyForm(f, async()=>{ await rpc('admin_note', {p_on:f.querySelector('[name=on]').checked, p_ka:$('#nt-ka').value, p_en:$('#nt-en').value}); toast(t('ad_ok')); await loadAdmin(); sync(); }); }
   else if(f.id==='delform'){ deleteAccount(f); }
   else if(f.id==='coform'){ submitCheckout(f); }
@@ -5341,7 +5497,7 @@ document.addEventListener('change', e=>{
     case 'own': draft.own = el.checked; break;
     case 'f-cond': ui.conds = el.checked ? ui.conds.concat(el.value) : ui.conds.filter(c=>c!==el.value); updateResults(); break;
     case 'f-color': ui.colors = el.checked ? ui.colors.concat(el.value) : ui.colors.filter(c=>c!==el.value); updateResults(); break;
-    case 'lang': lang = el.value; store.set('uiLang',lang); render(false); toast(t('saved')); { const r=$('#lang-'+lang); if(r) r.focus(); } break;
+    case 'lang': { const to = el.value; store.set('uiLang',to); smooth(()=>{ lang = to; render(false); const x=$('#lang-'+lang); if(x) x.focus({preventScroll:true}); if(!document.startViewTransition && !calm()) document.body.animate([{opacity:.15},{opacity:1}],{duration:450,easing:'ease'}); toast(t('saved')); }, 'lang'); break; }
     case 'theme': setTheme(el.value); break;
     case 'cond': draft.cond = el.value; $('#suggest') && ($('#suggest').innerHTML = suggestHTML()); syncPreview(); break;
     case 'size': draft.size = el.value; syncPreview(); break;
